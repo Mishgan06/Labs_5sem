@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<structure>
+  <type>grammar</type>
+  <production>
+    <left>N</left>
+    <right>aN</right>
+  </production>
+  <production>
+    <left>N</left>
+    <right>bN</right>
+  </production>
+  <production>
+    <left>N</left>
+    <right>dN</right>
+  </production>
+  <production>
+    <left>N</left>
+    <right />
+  </production>
+</structure>

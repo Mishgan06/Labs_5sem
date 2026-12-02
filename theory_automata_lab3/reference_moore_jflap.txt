@@ -1,0 +1,21 @@
+SHOT 01_moore
+SHOT 02_moore_three_results
+MOORE  y1
+MOORE abdda y1
+MOORE d y1
+MOORE dca y2
+MOORE bdcaab y2
+MOORE dcadca y2
+MOORE ddcaa y2
+MOORE dcadcab y2
+MOORE c y3
+MOORE ca y3
+MOORE dc y3
+MOORE dcb y3
+MOORE dcd y3
+MOORE aca y3
+MOORE dccaa y3
+MOORE dcac y3
+MOORE dcaacda y3
+MOORE abcdca y3
+DONE

@@ -1,0 +1,89 @@
+{
+  "three_signals": [
+    "y1",
+    "y2",
+    "y3"
+  ],
+  "exhaustive_words_checked": 5461,
+  "maximum_length": 6,
+  "native_jflap_inputs_checked": 18,
+  "gui_tree_examples": {
+    "ab": "y1",
+    "dca": "y2",
+    "dc": "y3"
+  },
+  "results": [
+    {
+      "word": "",
+      "result": "y1"
+    },
+    {
+      "word": "abdda",
+      "result": "y1"
+    },
+    {
+      "word": "d",
+      "result": "y1"
+    },
+    {
+      "word": "dca",
+      "result": "y2"
+    },
+    {
+      "word": "bdcaab",
+      "result": "y2"
+    },
+    {
+      "word": "dcadca",
+      "result": "y2"
+    },
+    {
+      "word": "ddcaa",
+      "result": "y2"
+    },
+    {
+      "word": "dcadcab",
+      "result": "y2"
+    },
+    {
+      "word": "c",
+      "result": "y3"
+    },
+    {
+      "word": "ca",
+      "result": "y3"
+    },
+    {
+      "word": "dc",
+      "result": "y3"
+    },
+    {
+      "word": "dcb",
+      "result": "y3"
+    },
+    {
+      "word": "dcd",
+      "result": "y3"
+    },
+    {
+      "word": "aca",
+      "result": "y3"
+    },
+    {
+      "word": "dccaa",
+      "result": "y3"
+    },
+    {
+      "word": "dcac",
+      "result": "y3"
+    },
+    {
+      "word": "dcaacda",
+      "result": "y3"
+    },
+    {
+      "word": "abcdca",
+      "result": "y3"
+    }
+  ]
+}

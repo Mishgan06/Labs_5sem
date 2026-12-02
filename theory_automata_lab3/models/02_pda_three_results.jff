@@ -1,0 +1,493 @@
+<?xml version='1.0' encoding='utf-8'?>
+<structure>
+  <type>pda</type>
+  <automaton>
+    <state id="0" name="start">
+      <x>750</x>
+      <y>60</y>
+      <initial />
+    </state>
+    <state id="1" name="G1">
+      <x>200</x>
+      <y>650</y>
+    </state>
+    <state id="2" name="G2">
+      <x>750</x>
+      <y>650</y>
+    </state>
+    <state id="3" name="G3">
+      <x>1300</x>
+      <y>650</y>
+    </state>
+    <state id="4" name="y1">
+      <x>200</x>
+      <y>900</y>
+      <final />
+    </state>
+    <state id="5" name="y2">
+      <x>750</x>
+      <y>900</y>
+      <final />
+    </state>
+    <state id="6" name="y3">
+      <x>1300</x>
+      <y>900</y>
+      <final />
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read />
+      <pop>Z</pop>
+      <push>N1</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read />
+      <pop>N</pop>
+      <push>aN</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read />
+      <pop>N</pop>
+      <push>bN</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read />
+      <pop>N</pop>
+      <push>dN</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read />
+      <pop>N</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>a</read>
+      <pop>a</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>b</read>
+      <pop>b</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>c</read>
+      <pop>c</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>d</read>
+      <pop>d</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>4</to>
+      <read />
+      <pop>1</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>2</to>
+      <read />
+      <pop>Z</pop>
+      <push>H2</push>
+    <controlx>300</controlx><controly>500</controly></transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>H</pop>
+      <push>aH</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>H</pop>
+      <push>bH</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>H</pop>
+      <push>dI</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>I</pop>
+      <push>aH</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>I</pop>
+      <push>bH</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>I</pop>
+      <push>cJ</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>I</pop>
+      <push>dI</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>J</pop>
+      <push>aK</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>K</pop>
+      <push>aK</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>K</pop>
+      <push>bK</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>K</pop>
+      <push>dL</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>K</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>L</pop>
+      <push>aK</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>L</pop>
+      <push>bK</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>L</pop>
+      <push>cJ</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>L</pop>
+      <push>dL</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read />
+      <pop>L</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>a</read>
+      <pop>a</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>b</read>
+      <pop>b</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>c</read>
+      <pop>c</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>d</read>
+      <pop>d</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>5</to>
+      <read />
+      <pop>2</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>3</to>
+      <read />
+      <pop>Z</pop>
+      <push>P3</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>P</pop>
+      <push>aP</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>P</pop>
+      <push>bP</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>P</pop>
+      <push>cV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>P</pop>
+      <push>dQ</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>Q</pop>
+      <push>aP</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>Q</pop>
+      <push>bP</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>Q</pop>
+      <push>cR</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>Q</pop>
+      <push>dQ</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>R</pop>
+      <push>aT</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>R</pop>
+      <push>bV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>R</pop>
+      <push>cV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>R</pop>
+      <push>dV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>R</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>T</pop>
+      <push>aT</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>T</pop>
+      <push>bT</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>T</pop>
+      <push>cV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>T</pop>
+      <push>dU</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>U</pop>
+      <push>aT</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>U</pop>
+      <push>bT</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>U</pop>
+      <push>cR</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>U</pop>
+      <push>dU</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>V</pop>
+      <push>aV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>V</pop>
+      <push>bV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>V</pop>
+      <push>cV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>V</pop>
+      <push>dV</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read />
+      <pop>V</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>a</read>
+      <pop>a</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>b</read>
+      <pop>b</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>c</read>
+      <pop>c</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>d</read>
+      <pop>d</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>6</to>
+      <read />
+      <pop>3</pop>
+      <push />
+    </transition>
+  </automaton>
+</structure>
