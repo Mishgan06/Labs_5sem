@@ -1,0 +1,4 @@
+﻿Variable,a,b,c,$
+S,S -> A,S -> Bb,S -> Bb,ERROR
+A,A -> aB,ERROR,ERROR,ERROR
+B,ERROR,B -> ba,B -> cAa,ERROR

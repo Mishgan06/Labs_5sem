@@ -1,0 +1,18 @@
+0	0	acabaa$	Press step to begin.
+1	4a0	cabaa$	Shifting a
+2	6c4a0	abaa$	Shifting c
+3	4a6c4a0	baa$	Shifting a
+4	5b4a6c4a0	aa$	Shifting b
+5	9a5b4a6c4a0	a$	Shifting a
+6	4a6c4a0	a$	Reducing by B→ba, ba popped off stack
+7	8B4a6c4a0	a$	Reducing by B→ba, B pushed on stack
+8	6c4a0	a$	Reducing by A→aB, aB popped off stack
+9	10A6c4a0	a$	Reducing by A→aB, A pushed on stack
+10	11a10A6c4a0	$	Shifting a
+11	4a0	$	Reducing by B→cAa, cAa popped off stack
+12	8B4a0	$	Reducing by B→cAa, B pushed on stack
+13	0	$	Reducing by A→aB, aB popped off stack
+14	1A0	$	Reducing by A→aB, A pushed on stack
+15	0	$	Reducing by S→A, A popped off stack
+16	3S0	$	Reducing by S→A, S pushed on stack
+17	S0	$	String accepted

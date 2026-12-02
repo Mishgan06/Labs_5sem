@@ -1,0 +1,53 @@
+IS_LL1 true
+ENGINE_FIRST {a=[a], A=[a], b=[b], B=[b, c], c=[c], S=[a, b, c]}
+ENGINE_FOLLOW {A=[a, $], B=[a, b, $], S=[$]}
+SHOT 01_grammar
+SHOT 02a_ll_build_step
+SHOT 02_ll_table
+DUMP LL_TABLE
+TABLE edu.duke.cs.jflap.gui.grammar.GrammarTable
+			
+S	edu.duke.cs.jflap.gui.grammar.ArrowIcon@3d7bca88	A	
+S	edu.duke.cs.jflap.gui.grammar.ArrowIcon@3d7bca88	Bb	
+A	edu.duke.cs.jflap.gui.grammar.ArrowIcon@3d7bca88	aB	
+B	edu.duke.cs.jflap.gui.grammar.ArrowIcon@3d7bca88	ba	
+B	edu.duke.cs.jflap.gui.grammar.ArrowIcon@3d7bca88	cAa	
+	null		
+TABLE edu.duke.cs.jflap.gui.grammar.parse.FirstFollowTable
+ 	FIRST	FOLLOW	
+A	a	a$	
+B	bc	ab$	
+S	abc	$	
+TABLE edu.duke.cs.jflap.gui.grammar.parse.LLParseTablePane
+ 	a	b	c	$	
+A	aB				
+B		ba	cAa		
+S	A	Bb	Bb		
+SHOT 03_ll_mid
+RESULT	LL	acabaa	Accept	String successfully parsed!	STACK=	INPUT=$
+SHOT 04_ll_accept
+RESULT	LL	cabaab	Accept	String successfully parsed!	STACK=	INPUT=$
+SHOT 05_ll_branch2
+RESULT	LL	acaba	Reject	String rejected.	STACK=a	INPUT=$
+SHOT 06_ll_reject
+RESULT	LL	aba	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	bab	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	acabaa	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	cabaab	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	acacabaaa	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	cacabaaab	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	acacacabaaaa	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL	cacacabaaaab	Accept	String successfully parsed!	STACK=	INPUT=$
+RESULT	LL		Reject	String rejected.	STACK=	INPUT=$
+RESULT	LL	a	Reject	String rejected.	STACK=	INPUT=$
+RESULT	LL	b	Reject	String rejected.	STACK=ab	INPUT=$
+RESULT	LL	c	Reject	String rejected.	STACK=ab	INPUT=$
+RESULT	LL	ab	Reject	String rejected.	STACK=a	INPUT=$
+RESULT	LL	ba	Reject	String rejected.	STACK=b	INPUT=$
+RESULT	LL	abb	Reject	String rejected.	STACK=a	INPUT=b$
+RESULT	LL	abaa	Reject	String rejected.	STACK=	INPUT=a$
+RESULT	LL	cabaa	Reject	String rejected.	STACK=b	INPUT=$
+RESULT	LL	caba	Reject	String rejected.	STACK=ab	INPUT=$
+RESULT	LL	acaba	Reject	String rejected.	STACK=a	INPUT=$
+RESULT	LL	acabaab	Reject	String rejected.	STACK=	INPUT=b$
+DONE

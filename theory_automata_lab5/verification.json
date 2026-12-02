@@ -1,0 +1,1147 @@
+{
+  "productions": [
+    [
+      "S",
+      "A"
+    ],
+    [
+      "S",
+      "Bb"
+    ],
+    [
+      "A",
+      "aB"
+    ],
+    [
+      "B",
+      "ba"
+    ],
+    [
+      "B",
+      "cAa"
+    ]
+  ],
+  "first": {
+    "S": [
+      "a",
+      "b",
+      "c"
+    ],
+    "A": [
+      "a"
+    ],
+    "B": [
+      "b",
+      "c"
+    ]
+  },
+  "follow": {
+    "S": [
+      "$"
+    ],
+    "A": [
+      "$",
+      "a"
+    ],
+    "B": [
+      "$",
+      "a",
+      "b"
+    ]
+  },
+  "table": {
+    "S,a": "A",
+    "S,c": "Bb",
+    "S,b": "Bb",
+    "A,a": "aB",
+    "B,b": "ba",
+    "B,c": "cAa"
+  },
+  "exhaustive_max_length": 9,
+  "exhaustive_word_count": 29524,
+  "accepted_up_to_9": [
+    "aba",
+    "acabaa",
+    "acacabaaa",
+    "bab",
+    "cabaab",
+    "cacabaaab"
+  ],
+  "tests": [
+    {
+      "input": "aba",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "aba$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "aba$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "aba$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "ba$",
+          "B → ba"
+        ],
+        [
+          "ba$",
+          "ba$",
+          "Считать b"
+        ],
+        [
+          "a$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "bab",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "bab$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "bab$",
+          "B → ba"
+        ],
+        [
+          "bab$",
+          "bab$",
+          "Считать b"
+        ],
+        [
+          "ab$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "acabaa",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "acabaa$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "acabaa$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "acabaa$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "cabaa$",
+          "B → cAa"
+        ],
+        [
+          "cAa$",
+          "cabaa$",
+          "Считать c"
+        ],
+        [
+          "Aa$",
+          "abaa$",
+          "A → aB"
+        ],
+        [
+          "aBa$",
+          "abaa$",
+          "Считать a"
+        ],
+        [
+          "Ba$",
+          "baa$",
+          "B → ba"
+        ],
+        [
+          "baa$",
+          "baa$",
+          "Считать b"
+        ],
+        [
+          "aa$",
+          "aa$",
+          "Считать a"
+        ],
+        [
+          "a$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "cabaab",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "cabaab$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "cabaab$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "cabaab$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "abaab$",
+          "A → aB"
+        ],
+        [
+          "aBab$",
+          "abaab$",
+          "Считать a"
+        ],
+        [
+          "Bab$",
+          "baab$",
+          "B → ba"
+        ],
+        [
+          "baab$",
+          "baab$",
+          "Считать b"
+        ],
+        [
+          "aab$",
+          "aab$",
+          "Считать a"
+        ],
+        [
+          "ab$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "acacabaaa",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "acacabaaa$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "acacabaaa$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "acacabaaa$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "cacabaaa$",
+          "B → cAa"
+        ],
+        [
+          "cAa$",
+          "cacabaaa$",
+          "Считать c"
+        ],
+        [
+          "Aa$",
+          "acabaaa$",
+          "A → aB"
+        ],
+        [
+          "aBa$",
+          "acabaaa$",
+          "Считать a"
+        ],
+        [
+          "Ba$",
+          "cabaaa$",
+          "B → cAa"
+        ],
+        [
+          "cAaa$",
+          "cabaaa$",
+          "Считать c"
+        ],
+        [
+          "Aaa$",
+          "abaaa$",
+          "A → aB"
+        ],
+        [
+          "aBaa$",
+          "abaaa$",
+          "Считать a"
+        ],
+        [
+          "Baa$",
+          "baaa$",
+          "B → ba"
+        ],
+        [
+          "baaa$",
+          "baaa$",
+          "Считать b"
+        ],
+        [
+          "aaa$",
+          "aaa$",
+          "Считать a"
+        ],
+        [
+          "aa$",
+          "aa$",
+          "Считать a"
+        ],
+        [
+          "a$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "cacabaaab",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "cacabaaab$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "cacabaaab$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "cacabaaab$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "acabaaab$",
+          "A → aB"
+        ],
+        [
+          "aBab$",
+          "acabaaab$",
+          "Считать a"
+        ],
+        [
+          "Bab$",
+          "cabaaab$",
+          "B → cAa"
+        ],
+        [
+          "cAaab$",
+          "cabaaab$",
+          "Считать c"
+        ],
+        [
+          "Aaab$",
+          "abaaab$",
+          "A → aB"
+        ],
+        [
+          "aBaab$",
+          "abaaab$",
+          "Считать a"
+        ],
+        [
+          "Baab$",
+          "baaab$",
+          "B → ba"
+        ],
+        [
+          "baaab$",
+          "baaab$",
+          "Считать b"
+        ],
+        [
+          "aaab$",
+          "aaab$",
+          "Считать a"
+        ],
+        [
+          "aab$",
+          "aab$",
+          "Считать a"
+        ],
+        [
+          "ab$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "acacacabaaaa",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "acacacabaaaa$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "acacacabaaaa$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "acacacabaaaa$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "cacacabaaaa$",
+          "B → cAa"
+        ],
+        [
+          "cAa$",
+          "cacacabaaaa$",
+          "Считать c"
+        ],
+        [
+          "Aa$",
+          "acacabaaaa$",
+          "A → aB"
+        ],
+        [
+          "aBa$",
+          "acacabaaaa$",
+          "Считать a"
+        ],
+        [
+          "Ba$",
+          "cacabaaaa$",
+          "B → cAa"
+        ],
+        [
+          "cAaa$",
+          "cacabaaaa$",
+          "Считать c"
+        ],
+        [
+          "Aaa$",
+          "acabaaaa$",
+          "A → aB"
+        ],
+        [
+          "aBaa$",
+          "acabaaaa$",
+          "Считать a"
+        ],
+        [
+          "Baa$",
+          "cabaaaa$",
+          "B → cAa"
+        ],
+        [
+          "cAaaa$",
+          "cabaaaa$",
+          "Считать c"
+        ],
+        [
+          "Aaaa$",
+          "abaaaa$",
+          "A → aB"
+        ],
+        [
+          "aBaaa$",
+          "abaaaa$",
+          "Считать a"
+        ],
+        [
+          "Baaa$",
+          "baaaa$",
+          "B → ba"
+        ],
+        [
+          "baaaa$",
+          "baaaa$",
+          "Считать b"
+        ],
+        [
+          "aaaa$",
+          "aaaa$",
+          "Считать a"
+        ],
+        [
+          "aaa$",
+          "aaa$",
+          "Считать a"
+        ],
+        [
+          "aa$",
+          "aa$",
+          "Считать a"
+        ],
+        [
+          "a$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "cacacabaaaab",
+      "accepted": true,
+      "trace": [
+        [
+          "S$",
+          "cacacabaaaab$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "cacacabaaaab$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "cacacabaaaab$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "acacabaaaab$",
+          "A → aB"
+        ],
+        [
+          "aBab$",
+          "acacabaaaab$",
+          "Считать a"
+        ],
+        [
+          "Bab$",
+          "cacabaaaab$",
+          "B → cAa"
+        ],
+        [
+          "cAaab$",
+          "cacabaaaab$",
+          "Считать c"
+        ],
+        [
+          "Aaab$",
+          "acabaaaab$",
+          "A → aB"
+        ],
+        [
+          "aBaab$",
+          "acabaaaab$",
+          "Считать a"
+        ],
+        [
+          "Baab$",
+          "cabaaaab$",
+          "B → cAa"
+        ],
+        [
+          "cAaaab$",
+          "cabaaaab$",
+          "Считать c"
+        ],
+        [
+          "Aaaab$",
+          "abaaaab$",
+          "A → aB"
+        ],
+        [
+          "aBaaab$",
+          "abaaaab$",
+          "Считать a"
+        ],
+        [
+          "Baaab$",
+          "baaaab$",
+          "B → ba"
+        ],
+        [
+          "baaaab$",
+          "baaaab$",
+          "Считать b"
+        ],
+        [
+          "aaaab$",
+          "aaaab$",
+          "Считать a"
+        ],
+        [
+          "aaab$",
+          "aaab$",
+          "Считать a"
+        ],
+        [
+          "aab$",
+          "aab$",
+          "Считать a"
+        ],
+        [
+          "ab$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "$",
+          "$",
+          "Принять"
+        ]
+      ]
+    },
+    {
+      "input": "",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "$",
+          "Ошибка: пустая ячейка M[S,$]"
+        ]
+      ]
+    },
+    {
+      "input": "a",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "a$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "a$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "$",
+          "Ошибка: пустая ячейка M[B,$]"
+        ]
+      ]
+    },
+    {
+      "input": "b",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "b$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "b$",
+          "B → ba"
+        ],
+        [
+          "bab$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "ab$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "c",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "c$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "c$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "c$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "$",
+          "Ошибка: пустая ячейка M[A,$]"
+        ]
+      ]
+    },
+    {
+      "input": "ab",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "ab$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "ab$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "b$",
+          "B → ba"
+        ],
+        [
+          "ba$",
+          "b$",
+          "Считать b"
+        ],
+        [
+          "a$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "ba",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "ba$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "ba$",
+          "B → ba"
+        ],
+        [
+          "bab$",
+          "ba$",
+          "Считать b"
+        ],
+        [
+          "ab$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "abb",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "abb$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "abb$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "abb$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "bb$",
+          "B → ba"
+        ],
+        [
+          "ba$",
+          "bb$",
+          "Считать b"
+        ],
+        [
+          "a$",
+          "b$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "abaa",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "abaa$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "abaa$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "abaa$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "baa$",
+          "B → ba"
+        ],
+        [
+          "ba$",
+          "baa$",
+          "Считать b"
+        ],
+        [
+          "a$",
+          "aa$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "a$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "cabaa",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "cabaa$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "cabaa$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "cabaa$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "abaa$",
+          "A → aB"
+        ],
+        [
+          "aBab$",
+          "abaa$",
+          "Считать a"
+        ],
+        [
+          "Bab$",
+          "baa$",
+          "B → ba"
+        ],
+        [
+          "baab$",
+          "baa$",
+          "Считать b"
+        ],
+        [
+          "aab$",
+          "aa$",
+          "Считать a"
+        ],
+        [
+          "ab$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "b$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "caba",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "caba$",
+          "S → Bb"
+        ],
+        [
+          "Bb$",
+          "caba$",
+          "B → cAa"
+        ],
+        [
+          "cAab$",
+          "caba$",
+          "Считать c"
+        ],
+        [
+          "Aab$",
+          "aba$",
+          "A → aB"
+        ],
+        [
+          "aBab$",
+          "aba$",
+          "Считать a"
+        ],
+        [
+          "Bab$",
+          "ba$",
+          "B → ba"
+        ],
+        [
+          "baab$",
+          "ba$",
+          "Считать b"
+        ],
+        [
+          "aab$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "ab$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "acaba",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "acaba$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "acaba$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "acaba$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "caba$",
+          "B → cAa"
+        ],
+        [
+          "cAa$",
+          "caba$",
+          "Считать c"
+        ],
+        [
+          "Aa$",
+          "aba$",
+          "A → aB"
+        ],
+        [
+          "aBa$",
+          "aba$",
+          "Считать a"
+        ],
+        [
+          "Ba$",
+          "ba$",
+          "B → ba"
+        ],
+        [
+          "baa$",
+          "ba$",
+          "Считать b"
+        ],
+        [
+          "aa$",
+          "a$",
+          "Считать a"
+        ],
+        [
+          "a$",
+          "$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    },
+    {
+      "input": "acabaab",
+      "accepted": false,
+      "trace": [
+        [
+          "S$",
+          "acabaab$",
+          "S → A"
+        ],
+        [
+          "A$",
+          "acabaab$",
+          "A → aB"
+        ],
+        [
+          "aB$",
+          "acabaab$",
+          "Считать a"
+        ],
+        [
+          "B$",
+          "cabaab$",
+          "B → cAa"
+        ],
+        [
+          "cAa$",
+          "cabaab$",
+          "Считать c"
+        ],
+        [
+          "Aa$",
+          "abaab$",
+          "A → aB"
+        ],
+        [
+          "aBa$",
+          "abaab$",
+          "Считать a"
+        ],
+        [
+          "Ba$",
+          "baab$",
+          "B → ba"
+        ],
+        [
+          "baa$",
+          "baab$",
+          "Считать b"
+        ],
+        [
+          "aa$",
+          "aab$",
+          "Считать a"
+        ],
+        [
+          "a$",
+          "ab$",
+          "Считать a"
+        ],
+        [
+          "$",
+          "b$",
+          "Ошибка: символы не совпадают"
+        ]
+      ]
+    }
+  ]
+}

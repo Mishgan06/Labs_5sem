@@ -1,0 +1,24 @@
+0		acaba$	Press step to begin.
+1	S	acaba$	Initialization complete.
+2		acaba$	Replacing S with A.
+3	A	acaba$	Replacing S with A.
+4		acaba$	Replacing A with aB.
+5	B	acaba$	Replacing A with aB.
+6	aB	acaba$	Replacing A with aB.
+7	B	caba$	Matched a.
+8		caba$	Replacing B with cAa.
+9	a	caba$	Replacing B with cAa.
+10	Aa	caba$	Replacing B with cAa.
+11	cAa	caba$	Replacing B with cAa.
+12	Aa	aba$	Matched c.
+13	a	aba$	Replacing A with aB.
+14	Ba	aba$	Replacing A with aB.
+15	aBa	aba$	Replacing A with aB.
+16	Ba	ba$	Matched a.
+17	a	ba$	Replacing B with ba.
+18	aa	ba$	Replacing B with ba.
+19	baa	ba$	Replacing B with ba.
+20	aa	a$	Matched b.
+21	a	$	Matched a.
+22	a	$	Stack and input don't match.
+23	a	$	String rejected.

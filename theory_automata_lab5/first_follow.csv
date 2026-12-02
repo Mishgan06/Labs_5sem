@@ -1,0 +1,4 @@
+﻿Variable,FIRST,FOLLOW
+S,a b c,$
+A,a,$ a
+B,b c,$ a b

@@ -1,0 +1,22 @@
+0		cabaab$	Press step to begin.
+1	S	cabaab$	Initialization complete.
+2		cabaab$	Replacing S with Bb.
+3	b	cabaab$	Replacing S with Bb.
+4	Bb	cabaab$	Replacing S with Bb.
+5	b	cabaab$	Replacing B with cAa.
+6	ab	cabaab$	Replacing B with cAa.
+7	Aab	cabaab$	Replacing B with cAa.
+8	cAab	cabaab$	Replacing B with cAa.
+9	Aab	abaab$	Matched c.
+10	ab	abaab$	Replacing A with aB.
+11	Bab	abaab$	Replacing A with aB.
+12	aBab	abaab$	Replacing A with aB.
+13	Bab	baab$	Matched a.
+14	ab	baab$	Replacing B with ba.
+15	aab	baab$	Replacing B with ba.
+16	baab	baab$	Replacing B with ba.
+17	aab	aab$	Matched b.
+18	ab	ab$	Matched a.
+19	b	b$	Matched a.
+20		$	Matched b.
+21		$	String successfully parsed!

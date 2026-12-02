@@ -1,0 +1,246 @@
+{
+  "LL": {
+    "acabaa": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "cabaab": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "acaba": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "a",
+      "input_remaining": "$"
+    },
+    "aba": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "bab": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "acacabaaa": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "cacabaaab": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "acacacabaaaa": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "cacacabaaaab": {
+      "accepted": true,
+      "status": "String successfully parsed!",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "a": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "",
+      "input_remaining": "$"
+    },
+    "b": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "ab",
+      "input_remaining": "$"
+    },
+    "c": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "ab",
+      "input_remaining": "$"
+    },
+    "ab": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "a",
+      "input_remaining": "$"
+    },
+    "ba": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "b",
+      "input_remaining": "$"
+    },
+    "abb": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "a",
+      "input_remaining": "b$"
+    },
+    "abaa": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "",
+      "input_remaining": "a$"
+    },
+    "cabaa": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "b",
+      "input_remaining": "$"
+    },
+    "caba": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "ab",
+      "input_remaining": "$"
+    },
+    "acabaab": {
+      "accepted": false,
+      "status": "String rejected.",
+      "stack": "",
+      "input_remaining": "b$"
+    }
+  },
+  "SLR": {
+    "acabaa": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "aba": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "bab": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "cabaab": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "acacabaaa": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "cacabaaab": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "acacacabaaaa": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "cacacabaaaab": {
+      "accepted": true,
+      "status": "String accepted",
+      "stack": "S0",
+      "input_remaining": "$"
+    },
+    "": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "0",
+      "input_remaining": "$"
+    },
+    "a": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "4a0",
+      "input_remaining": "$"
+    },
+    "b": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "5b0",
+      "input_remaining": "$"
+    },
+    "c": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "6c0",
+      "input_remaining": "$"
+    },
+    "ab": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "5b4a0",
+      "input_remaining": "$"
+    },
+    "ba": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "2B0",
+      "input_remaining": "$"
+    },
+    "abb": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "5b4a0",
+      "input_remaining": "b$"
+    },
+    "abaa": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "1A0",
+      "input_remaining": "a$"
+    },
+    "cabaa": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "2B0",
+      "input_remaining": "$"
+    },
+    "caba": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "10A6c0",
+      "input_remaining": "$"
+    },
+    "acaba": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "10A6c4a0",
+      "input_remaining": "$"
+    },
+    "acabaab": {
+      "accepted": false,
+      "status": "String rejected",
+      "stack": "8B4a0",
+      "input_remaining": "b$"
+    }
+  }
+}
