@@ -1,148 +1,191 @@
--- Мастерская ремонта техники. Лабораторная работа №3
--- MySQL 8.0.16+. Выполнять в выбранной пустой базе данных.
--- DDL получен из DataModal расширением StarUML и дополнен ограничениями.
+-- Практическая работа №3. Мастерская ремонта техники.
+-- MySQL 8.0.16+. Выполнять в выбранной пустой базе.
+-- Имена полей и таблиц повторяют физическую диаграмму StarUML.
 SET NAMES utf8mb4;
 
-CREATE TABLE `users` (
-    `user_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `role` VARCHAR(16) NOT NULL,
-    `full_name` VARCHAR(120) NOT NULL,
-    `login` VARCHAR(64) NOT NULL,
-    `password_hash` VARCHAR(255) NOT NULL,
-    `phone` VARCHAR(24),
-    `email` VARCHAR(254),
-    `is_blocked` BOOLEAN NOT NULL,
-    `specialty` VARCHAR(120),
-    `job_title` VARCHAR(120),
-    PRIMARY KEY (`user_id`),
-    UNIQUE (`login`),
-    CONSTRAINT ck_users_role CHECK (role IN ('CLIENT', 'MASTER', 'ADMIN'))
-) ENGINE=InnoDB;
+CREATE TABLE `Типы техники` (
+    `код_типа` BIGINT NOT NULL AUTO_INCREMENT,
+    `наименование` VARCHAR(80) NOT NULL,
+    PRIMARY KEY (`код_типа`),
+    UNIQUE (`наименование`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `device_types` (
-    `type_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `name` VARCHAR(80) NOT NULL,
-    PRIMARY KEY (`type_id`),
-    UNIQUE (`name`)
-) ENGINE=InnoDB;
+CREATE TABLE `Модели техники` (
+    `код_модели` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_типа` BIGINT NOT NULL,
+    `производитель` VARCHAR(80) NOT NULL,
+    `обозначение` VARCHAR(100) NOT NULL,
+    PRIMARY KEY (`код_модели`),
+    UNIQUE (`код_типа`, `производитель`, `обозначение`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `reception_slots` (
-    `slot_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `starts_at` DATETIME NOT NULL,
-    `ends_at` DATETIME NOT NULL,
-    PRIMARY KEY (`slot_id`),
-    UNIQUE (`starts_at`),
-    CONSTRAINT ck_slot_times CHECK (ends_at > starts_at)
-) ENGINE=InnoDB;
+CREATE TABLE `Устройства` (
+    `код_устройства` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_модели` BIGINT NOT NULL,
+    `серийный_номер` VARCHAR(100),
+    `комплектация` VARCHAR(150),
+    PRIMARY KEY (`код_устройства`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `repair_orders` (
-    `order_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `order_number` VARCHAR(24) NOT NULL,
-    `client_id` BIGINT NOT NULL,
-    `master_id` BIGINT,
-    `accepted_by_id` BIGINT,
-    `type_id` BIGINT NOT NULL,
-    `slot_id` BIGINT,
-    `manufacturer` VARCHAR(80) NOT NULL,
-    `device_model` VARCHAR(120) NOT NULL,
-    `reported_issue` TEXT NOT NULL,
-    `created_at` DATETIME NOT NULL,
-    `status` VARCHAR(32) NOT NULL,
-    `cancel_reason` VARCHAR(255),
-    PRIMARY KEY (`order_id`),
-    UNIQUE (`order_number`),
-    UNIQUE (`slot_id`),
-    CONSTRAINT ck_order_status CHECK (status IN ('NEW', 'DIAGNOSIS', 'AWAITING_APPROVAL', 'AWAITING_PARTS', 'IN_REPAIR', 'READY_FOR_PICKUP', 'CLOSED', 'CANCELLED')),
-    CONSTRAINT ck_order_cancellation CHECK (status <> 'CANCELLED' OR (cancel_reason IS NOT NULL AND CHAR_LENGTH(TRIM(cancel_reason)) > 0))
-) ENGINE=InnoDB;
+CREATE TABLE `Пользователи` (
+    `код_пользователя` BIGINT NOT NULL AUTO_INCREMENT,
+    `роль` VARCHAR(20) NOT NULL,
+    `фио` VARCHAR(120) NOT NULL,
+    `логин` VARCHAR(64) NOT NULL,
+    `хеш_пароля` VARCHAR(255) NOT NULL,
+    `телефон` VARCHAR(24),
+    `почта` VARCHAR(254),
+    `заблокирован` BOOLEAN NOT NULL,
+    `специализация` VARCHAR(120),
+    `должность` VARCHAR(120),
+    PRIMARY KEY (`код_пользователя`),
+    UNIQUE (`логин`),
+    CHECK (`роль` IN ('Клиент','Мастер','Администратор'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `diagnoses` (
-    `diagnosis_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `order_id` BIGINT NOT NULL,
-    `master_id` BIGINT NOT NULL,
-    `diagnosed_at` DATETIME NOT NULL,
-    `finding` TEXT NOT NULL,
-    `recommendations` TEXT,
-    PRIMARY KEY (`diagnosis_id`)
-) ENGINE=InnoDB;
+CREATE TABLE `Статусы заказов` (
+    `код_статуса` VARCHAR(24) NOT NULL,
+    `наименование` VARCHAR(80) NOT NULL,
+    PRIMARY KEY (`код_статуса`),
+    UNIQUE (`наименование`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `payments` (
-    `payment_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `order_id` BIGINT NOT NULL,
-    `registered_at` DATETIME NOT NULL,
-    `amount` DECIMAL(12,2) NOT NULL,
-    `status` VARCHAR(16) NOT NULL,
-    PRIMARY KEY (`payment_id`),
-    CONSTRAINT ck_payment_amount CHECK (amount > 0),
-    CONSTRAINT ck_payment_status CHECK (status IN ('PENDING', 'CONFIRMED', 'FAILED'))
-) ENGINE=InnoDB;
+CREATE TABLE `Заказы на ремонт` (
+    `код_заказа` BIGINT NOT NULL AUTO_INCREMENT,
+    `номер_заказа` VARCHAR(24) NOT NULL,
+    `код_клиента` BIGINT NOT NULL,
+    `код_мастера` BIGINT,
+    `код_приёмщика` BIGINT,
+    `код_устройства` BIGINT NOT NULL,
+    `код_статуса` VARCHAR(24) NOT NULL,
+    `неисправность` TEXT NOT NULL,
+    `дата_создания` DATETIME NOT NULL,
+    `причина_отмены` VARCHAR(255),
+    PRIMARY KEY (`код_заказа`),
+    UNIQUE (`номер_заказа`),
+    CHECK (`код_статуса` <> 'Отменён' OR (`причина_отмены` IS NOT NULL AND CHAR_LENGTH(TRIM(`причина_отмены`)) > 0))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `estimates` (
-    `estimate_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `order_id` BIGINT NOT NULL,
-    `version_no` INT NOT NULL,
-    `created_at` DATETIME NOT NULL,
-    `total` DECIMAL(12,2) NOT NULL,
-    `decision` VARCHAR(16),
-    `decided_at` DATETIME,
-    PRIMARY KEY (`estimate_id`),
-    UNIQUE (`order_id`, `version_no`),
-    CONSTRAINT ck_estimate_version CHECK (version_no > 0),
-    CONSTRAINT ck_estimate_total CHECK (total >= 0),
-    CONSTRAINT ck_estimate_decision CHECK ((decision IS NULL AND decided_at IS NULL) OR (decision IS NOT NULL AND decision IN ('APPROVED', 'REJECTED') AND decided_at IS NOT NULL))
-) ENGINE=InnoDB;
+CREATE TABLE `Интервалы приёма` (
+    `код_интервала` BIGINT NOT NULL AUTO_INCREMENT,
+    `начало` DATETIME NOT NULL,
+    `окончание` DATETIME NOT NULL,
+    PRIMARY KEY (`код_интервала`),
+    UNIQUE (`начало`),
+    CHECK (`окончание` > `начало`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `services` (
-    `service_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `name` VARCHAR(120) NOT NULL,
-    `current_price` DECIMAL(12,2) NOT NULL,
-    PRIMARY KEY (`service_id`),
-    UNIQUE (`name`),
-    CONSTRAINT ck_service_price CHECK (current_price >= 0)
-) ENGINE=InnoDB;
+CREATE TABLE `Записи на приём` (
+    `код_записи` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_заказа` BIGINT NOT NULL,
+    `код_интервала` BIGINT NOT NULL,
+    `дата_записи` DATETIME NOT NULL,
+    `состояние` VARCHAR(16) NOT NULL,
+    `занятый_интервал` BIGINT GENERATED ALWAYS AS (CASE WHEN `состояние` = 'Активна' THEN `код_интервала` ELSE NULL END) STORED,
+    `заказ_с_записью` BIGINT GENERATED ALWAYS AS (CASE WHEN `состояние` = 'Активна' THEN `код_заказа` ELSE NULL END) STORED,
+    PRIMARY KEY (`код_записи`),
+    UNIQUE (`занятый_интервал`),
+    UNIQUE (`заказ_с_записью`),
+    CHECK (`состояние` IN ('Активна','Отменена','Завершена'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `spare_parts` (
-    `part_id` BIGINT NOT NULL AUTO_INCREMENT,
-    `sku` VARCHAR(48) NOT NULL,
-    `name` VARCHAR(120) NOT NULL,
-    `current_price` DECIMAL(12,2) NOT NULL,
-    `stock_qty` INT NOT NULL,
-    PRIMARY KEY (`part_id`),
-    UNIQUE (`sku`),
-    CONSTRAINT ck_part_price CHECK (current_price >= 0),
-    CONSTRAINT ck_part_stock CHECK (stock_qty >= 0)
-) ENGINE=InnoDB;
+CREATE TABLE `Результаты диагностики` (
+    `код_результата` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_заказа` BIGINT NOT NULL,
+    `код_автора` BIGINT NOT NULL,
+    `дата_диагностики` DATETIME NOT NULL,
+    `неисправность` TEXT NOT NULL,
+    `рекомендации` TEXT,
+    PRIMARY KEY (`код_результата`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `estimate_services` (
-    `estimate_id` BIGINT NOT NULL,
-    `service_id` BIGINT NOT NULL,
-    `quantity` INT NOT NULL,
-    `unit_price` DECIMAL(12,2) NOT NULL,
-    PRIMARY KEY (`estimate_id`, `service_id`),
-    CONSTRAINT ck_estimate_service_quantity CHECK (quantity > 0),
-    CONSTRAINT ck_estimate_service_price CHECK (unit_price >= 0)
-) ENGINE=InnoDB;
+CREATE TABLE `Оплаты` (
+    `код_оплаты` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_заказа` BIGINT NOT NULL,
+    `дата_регистрации` DATETIME NOT NULL,
+    `сумма` DECIMAL(12,2) NOT NULL,
+    `состояние` VARCHAR(16) NOT NULL,
+    PRIMARY KEY (`код_оплаты`),
+    CHECK (`сумма` > 0),
+    CHECK (`состояние` IN ('Ожидает','Подтверждена','Отклонена'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `estimate_parts` (
-    `estimate_id` BIGINT NOT NULL,
-    `part_id` BIGINT NOT NULL,
-    `quantity` INT NOT NULL,
-    `unit_price` DECIMAL(12,2) NOT NULL,
-    PRIMARY KEY (`estimate_id`, `part_id`),
-    CONSTRAINT ck_estimate_part_quantity CHECK (quantity > 0),
-    CONSTRAINT ck_estimate_part_price CHECK (unit_price >= 0)
-) ENGINE=InnoDB;
+CREATE TABLE `Сметы` (
+    `код_сметы` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_заказа` BIGINT NOT NULL,
+    `номер_версии` INT NOT NULL,
+    `дата_сметы` DATETIME NOT NULL,
+    `итог` DECIMAL(12,2) NOT NULL,
+    `решение` VARCHAR(16),
+    `дата_решения` DATETIME,
+    PRIMARY KEY (`код_сметы`),
+    UNIQUE (`код_заказа`, `номер_версии`),
+    CHECK (`номер_версии` > 0 AND `итог` >= 0),
+    CHECK ((`решение` IS NULL AND `дата_решения` IS NULL) OR (`решение` IS NOT NULL AND `решение` IN ('Принята','Отклонена') AND `дата_решения` IS NOT NULL))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-ALTER TABLE `repair_orders` ADD FOREIGN KEY (`client_id`) REFERENCES `users`(`user_id`);
-ALTER TABLE `repair_orders` ADD FOREIGN KEY (`type_id`) REFERENCES `device_types`(`type_id`);
-ALTER TABLE `repair_orders` ADD FOREIGN KEY (`master_id`) REFERENCES `users`(`user_id`);
-ALTER TABLE `repair_orders` ADD FOREIGN KEY (`accepted_by_id`) REFERENCES `users`(`user_id`);
-ALTER TABLE `repair_orders` ADD FOREIGN KEY (`slot_id`) REFERENCES `reception_slots`(`slot_id`);
-ALTER TABLE `diagnoses` ADD FOREIGN KEY (`master_id`) REFERENCES `users`(`user_id`);
-ALTER TABLE `diagnoses` ADD FOREIGN KEY (`order_id`) REFERENCES `repair_orders`(`order_id`);
-ALTER TABLE `payments` ADD FOREIGN KEY (`order_id`) REFERENCES `repair_orders`(`order_id`);
-ALTER TABLE `estimates` ADD FOREIGN KEY (`order_id`) REFERENCES `repair_orders`(`order_id`);
-ALTER TABLE `estimate_services` ADD FOREIGN KEY (`estimate_id`) REFERENCES `estimates`(`estimate_id`);
-ALTER TABLE `estimate_services` ADD FOREIGN KEY (`service_id`) REFERENCES `services`(`service_id`);
-ALTER TABLE `estimate_parts` ADD FOREIGN KEY (`estimate_id`) REFERENCES `estimates`(`estimate_id`);
-ALTER TABLE `estimate_parts` ADD FOREIGN KEY (`part_id`) REFERENCES `spare_parts`(`part_id`);
+CREATE TABLE `Услуги` (
+    `код_услуги` BIGINT NOT NULL AUTO_INCREMENT,
+    `наименование` VARCHAR(120) NOT NULL,
+    `текущая_цена` DECIMAL(12,2) NOT NULL,
+    PRIMARY KEY (`код_услуги`),
+    UNIQUE (`наименование`),
+    CHECK (`текущая_цена` >= 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `Запасные части` (
+    `код_части` BIGINT NOT NULL AUTO_INCREMENT,
+    `артикул` VARCHAR(48) NOT NULL,
+    `наименование` VARCHAR(120) NOT NULL,
+    `текущая_цена` DECIMAL(12,2) NOT NULL,
+    `остаток` INT NOT NULL,
+    PRIMARY KEY (`код_части`),
+    UNIQUE (`артикул`),
+    CHECK (`текущая_цена` >= 0 AND `остаток` >= 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `Работы в смете` (
+    `код_сметы` BIGINT NOT NULL,
+    `код_услуги` BIGINT NOT NULL,
+    `количество` INT NOT NULL,
+    `цена_единицы` DECIMAL(12,2) NOT NULL,
+    PRIMARY KEY (`код_сметы`, `код_услуги`),
+    CHECK (`количество` > 0 AND `цена_единицы` >= 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `Запчасти в смете` (
+    `код_сметы` BIGINT NOT NULL,
+    `код_части` BIGINT NOT NULL,
+    `количество` INT NOT NULL,
+    `цена_единицы` DECIMAL(12,2) NOT NULL,
+    PRIMARY KEY (`код_сметы`, `код_части`),
+    CHECK (`количество` > 0 AND `цена_единицы` >= 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+ALTER TABLE `Модели техники` ADD FOREIGN KEY (`код_типа`) REFERENCES `Типы техники`(`код_типа`);
+ALTER TABLE `Устройства` ADD FOREIGN KEY (`код_модели`) REFERENCES `Модели техники`(`код_модели`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_устройства`) REFERENCES `Устройства`(`код_устройства`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_клиента`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_статуса`) REFERENCES `Статусы заказов`(`код_статуса`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_мастера`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_приёмщика`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Записи на приём` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
+ALTER TABLE `Записи на приём` ADD FOREIGN KEY (`код_интервала`) REFERENCES `Интервалы приёма`(`код_интервала`);
+ALTER TABLE `Результаты диагностики` ADD FOREIGN KEY (`код_автора`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Результаты диагностики` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
+ALTER TABLE `Оплаты` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
+ALTER TABLE `Сметы` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
+ALTER TABLE `Работы в смете` ADD FOREIGN KEY (`код_сметы`) REFERENCES `Сметы`(`код_сметы`);
+ALTER TABLE `Работы в смете` ADD FOREIGN KEY (`код_услуги`) REFERENCES `Услуги`(`код_услуги`);
+ALTER TABLE `Запчасти в смете` ADD FOREIGN KEY (`код_сметы`) REFERENCES `Сметы`(`код_сметы`);
+ALTER TABLE `Запчасти в смете` ADD FOREIGN KEY (`код_части`) REFERENCES `Запасные части`(`код_части`);
+
+INSERT INTO `Статусы заказов` (`код_статуса`, `наименование`) VALUES
+    ('Новый', 'Новый'),
+    ('Диагностика', 'На диагностике'),
+    ('Согласование', 'Ожидает согласования'),
+    ('Ожидает запчастей', 'Ожидает запчастей'),
+    ('Ремонт', 'В ремонте'),
+    ('Готов к выдаче', 'Готов к выдаче'),
+    ('Закрыт', 'Закрыт'),
+    ('Отменён', 'Отменён');
