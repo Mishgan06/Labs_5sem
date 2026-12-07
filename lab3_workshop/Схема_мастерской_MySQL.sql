@@ -27,20 +27,30 @@ CREATE TABLE `Устройства` (
     PRIMARY KEY (`код_устройства`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE `Пользователи` (
-    `код_пользователя` BIGINT NOT NULL AUTO_INCREMENT,
-    `роль` VARCHAR(20) NOT NULL,
+CREATE TABLE `Клиенты` (
+    `код_клиента` BIGINT NOT NULL AUTO_INCREMENT,
     `фио` VARCHAR(120) NOT NULL,
-    `логин` VARCHAR(64) NOT NULL,
-    `хеш_пароля` VARCHAR(255) NOT NULL,
-    `телефон` VARCHAR(24),
+    `телефон` VARCHAR(24) NOT NULL,
     `почта` VARCHAR(254),
-    `заблокирован` BOOLEAN NOT NULL,
-    `специализация` VARCHAR(120),
-    `должность` VARCHAR(120),
-    PRIMARY KEY (`код_пользователя`),
-    UNIQUE (`логин`),
-    CHECK (`роль` IN ('Клиент','Мастер','Администратор'))
+    PRIMARY KEY (`код_клиента`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `Должности` (
+    `код_должности` BIGINT NOT NULL AUTO_INCREMENT,
+    `наименование` VARCHAR(80) NOT NULL,
+    `описание` TEXT,
+    PRIMARY KEY (`код_должности`),
+    UNIQUE (`наименование`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `Сотрудники` (
+    `код_сотрудника` BIGINT NOT NULL AUTO_INCREMENT,
+    `код_должности` BIGINT NOT NULL,
+    `фио` VARCHAR(120) NOT NULL,
+    `табельный_номер` VARCHAR(20) NOT NULL,
+    `рабочий_телефон` VARCHAR(24),
+    PRIMARY KEY (`код_сотрудника`),
+    UNIQUE (`табельный_номер`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE `Статусы заказов` (
@@ -164,14 +174,15 @@ CREATE TABLE `Запчасти в смете` (
 
 ALTER TABLE `Модели техники` ADD FOREIGN KEY (`код_типа`) REFERENCES `Типы техники`(`код_типа`);
 ALTER TABLE `Устройства` ADD FOREIGN KEY (`код_модели`) REFERENCES `Модели техники`(`код_модели`);
+ALTER TABLE `Сотрудники` ADD FOREIGN KEY (`код_должности`) REFERENCES `Должности`(`код_должности`);
 ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_устройства`) REFERENCES `Устройства`(`код_устройства`);
-ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_клиента`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_клиента`) REFERENCES `Клиенты`(`код_клиента`);
 ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_статуса`) REFERENCES `Статусы заказов`(`код_статуса`);
-ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_мастера`) REFERENCES `Пользователи`(`код_пользователя`);
-ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_приёмщика`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_мастера`) REFERENCES `Сотрудники`(`код_сотрудника`);
+ALTER TABLE `Заказы на ремонт` ADD FOREIGN KEY (`код_приёмщика`) REFERENCES `Сотрудники`(`код_сотрудника`);
 ALTER TABLE `Записи на приём` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
 ALTER TABLE `Записи на приём` ADD FOREIGN KEY (`код_интервала`) REFERENCES `Интервалы приёма`(`код_интервала`);
-ALTER TABLE `Результаты диагностики` ADD FOREIGN KEY (`код_автора`) REFERENCES `Пользователи`(`код_пользователя`);
+ALTER TABLE `Результаты диагностики` ADD FOREIGN KEY (`код_автора`) REFERENCES `Сотрудники`(`код_сотрудника`);
 ALTER TABLE `Результаты диагностики` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
 ALTER TABLE `Оплаты` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
 ALTER TABLE `Сметы` ADD FOREIGN KEY (`код_заказа`) REFERENCES `Заказы на ремонт`(`код_заказа`);
