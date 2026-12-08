@@ -6,7 +6,10 @@ from models import Order, RepairOrder, parse_amount
 
 
 class OrderWindow:
+    """Форма ввода данных и отображения итоговой стоимости."""
+
     def __init__(self, window: tk.Tk):
+        """Создать поля формы, кнопки и блок результата."""
         self.window = window
         window.title("Мастерская — расчёт заказа")
         window.configure(background="#f3f5f8")
@@ -35,6 +38,7 @@ class OrderWindow:
             ("labor_cost", "Стоимость работ, ₽"),
             ("parts_cost", "Стоимость запчастей, ₽"),
         )
+        # Значения нужны для чтения данных, элементы ввода — для установки фокуса.
         self.fields = {}
         self.entries = {}
         for row, (key, label) in enumerate(fields):
@@ -70,6 +74,7 @@ class OrderWindow:
         self.entries["order_number"].focus_set()
 
     def calculate(self):
+        """Проверить ввод, создать заказ и показать итог из модели."""
         values = {key: field.get().strip() for key, field in self.fields.items()}
         for key, label in (("order_number", "номер заказа"), ("customer_name", "имя клиента"), ("device", "устройство")):
             if not values[key]:
@@ -82,6 +87,7 @@ class OrderWindow:
             except ValueError as error:
                 self.show_error(str(error), key)
                 return
+        # Формулу выполняет модель заказа. Окно только показывает результат.
         order: Order = RepairOrder(
             values["order_number"], values["customer_name"], costs["labor_cost"],
             values["device"], costs["parts_cost"],
@@ -92,12 +98,14 @@ class OrderWindow:
         self.details.set(f"Заказ № {order.order_number} · {order.device}")
 
     def show_error(self, message: str, key: str):
+        """Показать ошибку и вернуть фокус в нужное поле."""
         self.message.set(message)
         self.total_text.set("—")
         self.details.set("Проверьте данные заказа")
         self.entries[key].focus_set()
 
     def clear(self):
+        """Сбросить введённые данные, сообщение об ошибке и итог."""
         for field in self.fields.values():
             field.set("")
         self.message.set("")
@@ -107,6 +115,7 @@ class OrderWindow:
 
 
 def main():
+    """Открыть главное окно и запустить цикл событий Tkinter."""
     window = tk.Tk()
     OrderWindow(window)
     window.mainloop()
