@@ -6,7 +6,7 @@ class Заказ:
     def __init__(self):
         self.номер = None
         self.клиент = None
-        self.цена_работ = None
+        self.__цена_работ = None
 
     def рассчитать_стоимость(self, ):
         """Возвращает цену работ."""
