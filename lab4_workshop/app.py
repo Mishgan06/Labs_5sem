@@ -2,10 +2,10 @@
 import tkinter as tk
 from tkinter import font, ttk
 
-from models import Заказ, ЗаказНаРемонт, денежная_сумма
+from models import Order, RepairOrder, parse_amount
 
 
-class ОкноЗаказа:
+class OrderWindow:
     def __init__(self, window: tk.Tk):
         self.window = window
         window.title("Мастерская — расчёт заказа")
@@ -48,9 +48,9 @@ class ОкноЗаказа:
 
         actions = ttk.Frame(form, style="Form.TFrame")
         actions.grid(row=5, column=0, columnspan=2, sticky="w", pady=(8, 0))
-        self.calculate_button = ttk.Button(actions, text="Рассчитать", command=self.рассчитать)
+        self.calculate_button = ttk.Button(actions, text="Рассчитать", command=self.calculate)
         self.calculate_button.pack(side="left")
-        ttk.Button(actions, text="Очистить", command=self.очистить).pack(side="left", padx=(10, 0))
+        ttk.Button(actions, text="Очистить", command=self.clear).pack(side="left", padx=(10, 0))
 
         self.message = tk.StringVar()
         tk.Label(form, textvariable=self.message, bg="#f3f5f8", fg="#a1272e",
@@ -66,38 +66,38 @@ class ОкноЗаказа:
                  font=(font_family, 24, "bold")).pack(anchor="w", padx=14)
         tk.Label(summary, textvariable=self.details, bg="#e5edf7", fg="#354763").pack(
             anchor="w", padx=14, pady=(1, 10))
-        window.bind("<Return>", lambda event: self.рассчитать())
+        window.bind("<Return>", lambda event: self.calculate())
         self.entries["order_number"].focus_set()
 
-    def рассчитать(self):
+    def calculate(self):
         values = {key: field.get().strip() for key, field in self.fields.items()}
         for key, label in (("order_number", "номер заказа"), ("customer_name", "имя клиента"), ("device", "устройство")):
             if not values[key]:
-                self.показать_ошибку(f"Укажите {label}.", key)
+                self.show_error(f"Укажите {label}.", key)
                 return
         costs = {}
         for key in ("labor_cost", "parts_cost"):
             try:
-                costs[key] = денежная_сумма(values[key])
+                costs[key] = parse_amount(values[key])
             except ValueError as error:
-                self.показать_ошибку(str(error), key)
+                self.show_error(str(error), key)
                 return
-        order: Заказ = ЗаказНаРемонт(
+        order: Order = RepairOrder(
             values["order_number"], values["customer_name"], costs["labor_cost"],
             values["device"], costs["parts_cost"],
         )
-        formatted_total = f"{order.рассчитать_стоимость():,.2f}".replace(",", " ").replace(".", ",")
+        formatted_total = f"{order.calculate_cost():,.2f}".replace(",", " ").replace(".", ",")
         self.message.set("")
         self.total_text.set(f"{formatted_total} ₽")
         self.details.set(f"Заказ № {order.order_number} · {order.device}")
 
-    def показать_ошибку(self, message: str, key: str):
+    def show_error(self, message: str, key: str):
         self.message.set(message)
         self.total_text.set("—")
         self.details.set("Проверьте данные заказа")
         self.entries[key].focus_set()
 
-    def очистить(self):
+    def clear(self):
         for field in self.fields.values():
             field.set("")
         self.message.set("")
@@ -108,7 +108,7 @@ class ОкноЗаказа:
 
 def main():
     window = tk.Tk()
-    ОкноЗаказа(window)
+    OrderWindow(window)
     window.mainloop()
 
 

@@ -1,13 +1,13 @@
 
 # -*- coding: utf-8 -*-
 
-class Заказ:
+class Order:
     """Базовый заказ с номером, клиентом и ценой работ."""
     def __init__(self):
         self.order_number = None
         self.customer_name = None
         self.__labor_cost = None
 
-    def рассчитать_стоимость(self, ):
+    def calculate_cost(self, ):
         """Возвращает цену работ."""
         pass

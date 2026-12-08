@@ -3,7 +3,7 @@ from decimal import Decimal
 import re
 
 
-def денежная_сумма(value: str) -> Decimal:
+def parse_amount(value: str) -> Decimal:
     """Прочитать сумму в рублях с точностью до копейки."""
     value = value.strip()
     if not re.fullmatch(r"[0-9]{1,10}(?:[.,][0-9]{1,2})?", value):
@@ -11,29 +11,29 @@ def денежная_сумма(value: str) -> Decimal:
     return Decimal(value.replace(",", "."))
 
 
-def _проверить_стоимость(amount: Decimal) -> Decimal:
+def _validate_cost(amount: Decimal) -> Decimal:
     if (not amount.is_finite() or not Decimal("0") <= amount <= Decimal("9999999999.99")
             or amount != amount.quantize(Decimal("0.01"))):
         raise ValueError("Стоимость должна быть неотрицательной и задана с точностью до копейки.")
     return amount
 
 
-class Заказ:
+class Order:
     def __init__(self, order_number: str, customer_name: str, labor_cost: Decimal):
         self.order_number = order_number.strip()
         self.customer_name = customer_name.strip()
-        self.__labor_cost = _проверить_стоимость(labor_cost)
+        self.__labor_cost = _validate_cost(labor_cost)
 
-    def рассчитать_стоимость(self) -> Decimal:
+    def calculate_cost(self) -> Decimal:
         return self.__labor_cost
 
 
-class ЗаказНаРемонт(Заказ):
+class RepairOrder(Order):
     def __init__(self, order_number: str, customer_name: str, labor_cost: Decimal,
                  device: str, parts_cost: Decimal):
         super().__init__(order_number, customer_name, labor_cost)
         self.device = device.strip()
-        self.__parts_cost = _проверить_стоимость(parts_cost)
+        self.__parts_cost = _validate_cost(parts_cost)
 
-    def рассчитать_стоимость(self) -> Decimal:
-        return super().рассчитать_стоимость() + self.__parts_cost
+    def calculate_cost(self) -> Decimal:
+        return super().calculate_cost() + self.__parts_cost

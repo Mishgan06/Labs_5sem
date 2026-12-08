@@ -1,15 +1,15 @@
 
 # -*- coding: utf-8 -*-
 
-from Заказ import Заказ
+from order import Order
 
 
-class ЗаказНаРемонт(Заказ):
+class RepairOrder(Order):
     """Заказ, в котором к стоимости работ прибавляется стоимость запчастей."""
     def __init__(self):
         self.device = None
         self.__parts_cost = None
 
-    def рассчитать_стоимость(self, ):
+    def calculate_cost(self, ):
         """Складывает цену работ и цену запчастей."""
         pass
