@@ -1,21 +1,21 @@
 {
 	"_type": "Project",
-	"_id": "381604ccf78345e683ce98f5d3208367",
+	"_id": "6307c80ae7e1486e9e8ed918e4bde164",
 	"name": "Мастерская ремонта техники — ЛР4",
 	"ownedElements": [
 		{
 			"_type": "UMLModel",
-			"_id": "050f4e2484884c41b6928f34f2f29748",
+			"_id": "7fa655f208dc425580562d3dbe93494e",
 			"_parent": {
-				"$ref": "381604ccf78345e683ce98f5d3208367"
+				"$ref": "6307c80ae7e1486e9e8ed918e4bde164"
 			},
 			"name": "LogicalView",
 			"ownedElements": [
 				{
 					"_type": "UMLClassDiagram",
-					"_id": "bfadc1c768b54d62968fe5298ce8687a",
+					"_id": "94e6c918b4864dba9ac1e2393ef5bfe0",
 					"_parent": {
-						"$ref": "050f4e2484884c41b6928f34f2f29748"
+						"$ref": "7fa655f208dc425580562d3dbe93494e"
 					},
 					"name": "Расчёт стоимости заказа",
 					"documentation": "Классы расчёта стоимости в настольном интерфейсе мастерской.",
@@ -23,29 +23,29 @@
 					"ownedViews": [
 						{
 							"_type": "UMLClassView",
-							"_id": "7c5e84130cc541a1a311dc7126cd0619",
+							"_id": "3184c781fc364ba089d967ecdf4bd545",
 							"_parent": {
-								"$ref": "bfadc1c768b54d62968fe5298ce8687a"
+								"$ref": "94e6c918b4864dba9ac1e2393ef5bfe0"
 							},
 							"model": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							},
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
-									"_id": "232c6207d0f842a88fa4e60cf9353877",
+									"_id": "d3dbae273e0b4e67b8d0112315fa443b",
 									"_parent": {
-										"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+										"$ref": "3184c781fc364ba089d967ecdf4bd545"
 									},
 									"model": {
-										"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+										"$ref": "9fad945b30904d5096f8ab17572809b2"
 									},
 									"subViews": [
 										{
 											"_type": "LabelView",
-											"_id": "d32d9f1cc5b242a09a163c8a72ca7798",
+											"_id": "472d66d3054449a6b3cc1ae79a25c503",
 											"_parent": {
-												"$ref": "232c6207d0f842a88fa4e60cf9353877"
+												"$ref": "d3dbae273e0b4e67b8d0112315fa443b"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -59,9 +59,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "7e8bda4a53434018a73901b7e0ba5e63",
+											"_id": "d68f576b193c4a8ebea85df3200c5cb0",
 											"_parent": {
-												"$ref": "232c6207d0f842a88fa4e60cf9353877"
+												"$ref": "d3dbae273e0b4e67b8d0112315fa443b"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -76,9 +76,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "eff71dd693f14a039344c3bf12e358b5",
+											"_id": "066918abdf55430690af6cc105685102",
 											"_parent": {
-												"$ref": "232c6207d0f842a88fa4e60cf9353877"
+												"$ref": "d3dbae273e0b4e67b8d0112315fa443b"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -94,9 +94,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "12cef6b81bd843e4a0df680b0ec35aed",
+											"_id": "7d3ac6a3a52a4eeaa61abb6d87cc8d13",
 											"_parent": {
-												"$ref": "232c6207d0f842a88fa4e60cf9353877"
+												"$ref": "d3dbae273e0b4e67b8d0112315fa443b"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -120,36 +120,36 @@
 									"width": 361,
 									"height": 32,
 									"stereotypeLabel": {
-										"$ref": "d32d9f1cc5b242a09a163c8a72ca7798"
+										"$ref": "472d66d3054449a6b3cc1ae79a25c503"
 									},
 									"nameLabel": {
-										"$ref": "7e8bda4a53434018a73901b7e0ba5e63"
+										"$ref": "d68f576b193c4a8ebea85df3200c5cb0"
 									},
 									"namespaceLabel": {
-										"$ref": "eff71dd693f14a039344c3bf12e358b5"
+										"$ref": "066918abdf55430690af6cc105685102"
 									},
 									"propertyLabel": {
-										"$ref": "12cef6b81bd843e4a0df680b0ec35aed"
+										"$ref": "7d3ac6a3a52a4eeaa61abb6d87cc8d13"
 									}
 								},
 								{
 									"_type": "UMLAttributeCompartmentView",
-									"_id": "5d7a10f4c7c44f59a099e866b9fff579",
+									"_id": "8e99ab5637bc486bbd19cdf1ce2663bd",
 									"_parent": {
-										"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+										"$ref": "3184c781fc364ba089d967ecdf4bd545"
 									},
 									"model": {
-										"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+										"$ref": "9fad945b30904d5096f8ab17572809b2"
 									},
 									"subViews": [
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiVR5rDaw/oYc=",
+											"_id": "AAAAAAGiVSKzNqylmdg=",
 											"_parent": {
-												"$ref": "5d7a10f4c7c44f59a099e866b9fff579"
+												"$ref": "8e99ab5637bc486bbd19cdf1ce2663bd"
 											},
 											"model": {
-												"$ref": "833857f3b8aa4275ace9f6ed910569b2"
+												"$ref": "7dd53176b2fa420c9bca6cfb78f48802"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -159,17 +159,17 @@
 											"top": 77,
 											"width": 351,
 											"height": 20,
-											"text": "+номер: str",
+											"text": "+order_number: str",
 											"horizontalAlignment": 0
 										},
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiVR5rDaxCTig=",
+											"_id": "AAAAAAGiVSKzNqyoIns=",
 											"_parent": {
-												"$ref": "5d7a10f4c7c44f59a099e866b9fff579"
+												"$ref": "8e99ab5637bc486bbd19cdf1ce2663bd"
 											},
 											"model": {
-												"$ref": "ad7d403dfe444dc08c01034bc35e2909"
+												"$ref": "bc4729ca07d94fbd8563c3aa2f87b87c"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -179,17 +179,17 @@
 											"top": 99,
 											"width": 351,
 											"height": 20,
-											"text": "+клиент: str",
+											"text": "+customer_name: str",
 											"horizontalAlignment": 0
 										},
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiVR5rDaxFbto=",
+											"_id": "AAAAAAGiVSKzNqyrwKE=",
 											"_parent": {
-												"$ref": "5d7a10f4c7c44f59a099e866b9fff579"
+												"$ref": "8e99ab5637bc486bbd19cdf1ce2663bd"
 											},
 											"model": {
-												"$ref": "279dcdf05a33457c8ac517a8785fb920"
+												"$ref": "b7eb362c1e4e4274baf31e2edf085c88"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -199,7 +199,7 @@
 											"top": 121,
 											"width": 351,
 											"height": 20,
-											"text": "-__цена_работ: Decimal",
+											"text": "-__labor_cost: Decimal",
 											"horizontalAlignment": 0
 										}
 									],
@@ -215,22 +215,22 @@
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
-									"_id": "b61d89e0e2514bb488fad4603ce72d21",
+									"_id": "90d10ea6eed0486fbea83e7ef5b28379",
 									"_parent": {
-										"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+										"$ref": "3184c781fc364ba089d967ecdf4bd545"
 									},
 									"model": {
-										"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+										"$ref": "9fad945b30904d5096f8ab17572809b2"
 									},
 									"subViews": [
 										{
 											"_type": "UMLOperationView",
-											"_id": "AAAAAAGiVR5rDaxIZlI=",
+											"_id": "AAAAAAGiVSKzN6yuYmU=",
 											"_parent": {
-												"$ref": "b61d89e0e2514bb488fad4603ce72d21"
+												"$ref": "90d10ea6eed0486fbea83e7ef5b28379"
 											},
 											"model": {
-												"$ref": "b700fc2432ae415692b769b3b466c630"
+												"$ref": "b7b820799d584c93b79b8ae6f93abb12"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -256,12 +256,12 @@
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
-									"_id": "c77d614fed9848c28533576d6e4cd521",
+									"_id": "40301eebaeba413fb2abddba53ab7018",
 									"_parent": {
-										"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+										"$ref": "3184c781fc364ba089d967ecdf4bd545"
 									},
 									"model": {
-										"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+										"$ref": "9fad945b30904d5096f8ab17572809b2"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -276,12 +276,12 @@
 								},
 								{
 									"_type": "UMLTemplateParameterCompartmentView",
-									"_id": "9f1b633748f14eac919873b358f66c49",
+									"_id": "11d0f1e2617e4f87b98697513b93f78d",
 									"_parent": {
-										"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+										"$ref": "3184c781fc364ba089d967ecdf4bd545"
 									},
 									"model": {
-										"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+										"$ref": "9fad945b30904d5096f8ab17572809b2"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -307,46 +307,46 @@
 							"height": 138,
 							"showProperty": false,
 							"nameCompartment": {
-								"$ref": "232c6207d0f842a88fa4e60cf9353877"
+								"$ref": "d3dbae273e0b4e67b8d0112315fa443b"
 							},
 							"attributeCompartment": {
-								"$ref": "5d7a10f4c7c44f59a099e866b9fff579"
+								"$ref": "8e99ab5637bc486bbd19cdf1ce2663bd"
 							},
 							"operationCompartment": {
-								"$ref": "b61d89e0e2514bb488fad4603ce72d21"
+								"$ref": "90d10ea6eed0486fbea83e7ef5b28379"
 							},
 							"receptionCompartment": {
-								"$ref": "c77d614fed9848c28533576d6e4cd521"
+								"$ref": "40301eebaeba413fb2abddba53ab7018"
 							},
 							"templateParameterCompartment": {
-								"$ref": "9f1b633748f14eac919873b358f66c49"
+								"$ref": "11d0f1e2617e4f87b98697513b93f78d"
 							}
 						},
 						{
 							"_type": "UMLClassView",
-							"_id": "dfbb948b6c724433aa6bbc4e9dea3486",
+							"_id": "e150a3aaf15d43d98e884c1faaa67f3b",
 							"_parent": {
-								"$ref": "bfadc1c768b54d62968fe5298ce8687a"
+								"$ref": "94e6c918b4864dba9ac1e2393ef5bfe0"
 							},
 							"model": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
-									"_id": "3381d666608a4027a0c8beadf0f94ebe",
+									"_id": "e52a7fb0db0b48ea805c7b2604b3f976",
 									"_parent": {
-										"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+										"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 									},
 									"model": {
-										"$ref": "1e023de65ca04b458840df4cd21c927e"
+										"$ref": "b674d4a8123641c09a7500b3854b4b66"
 									},
 									"subViews": [
 										{
 											"_type": "LabelView",
-											"_id": "a6bda1f7cd744a59a1edbb32fc8c582d",
+											"_id": "335fd4b58b3941a189b1413a641df340",
 											"_parent": {
-												"$ref": "3381d666608a4027a0c8beadf0f94ebe"
+												"$ref": "e52a7fb0db0b48ea805c7b2604b3f976"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -360,9 +360,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "997dd41d542346ac99ada5c1b9440067",
+											"_id": "07f9ceb1512d4e0aa25bfca3f46ef210",
 											"_parent": {
-												"$ref": "3381d666608a4027a0c8beadf0f94ebe"
+												"$ref": "e52a7fb0db0b48ea805c7b2604b3f976"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -377,9 +377,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "94b3b29efcc645088670deb1e80f40bf",
+											"_id": "d2e2dade85454ce48b56758cc8afc7b7",
 											"_parent": {
-												"$ref": "3381d666608a4027a0c8beadf0f94ebe"
+												"$ref": "e52a7fb0db0b48ea805c7b2604b3f976"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -395,9 +395,9 @@
 										},
 										{
 											"_type": "LabelView",
-											"_id": "302e0febb0a94549a95a5e0d18d1486a",
+											"_id": "9d74ba51f3334310b5c2ff2fafe81e9a",
 											"_parent": {
-												"$ref": "3381d666608a4027a0c8beadf0f94ebe"
+												"$ref": "e52a7fb0db0b48ea805c7b2604b3f976"
 											},
 											"visible": false,
 											"lineColor": "#171717",
@@ -421,36 +421,36 @@
 									"width": 361,
 									"height": 32,
 									"stereotypeLabel": {
-										"$ref": "a6bda1f7cd744a59a1edbb32fc8c582d"
+										"$ref": "335fd4b58b3941a189b1413a641df340"
 									},
 									"nameLabel": {
-										"$ref": "997dd41d542346ac99ada5c1b9440067"
+										"$ref": "07f9ceb1512d4e0aa25bfca3f46ef210"
 									},
 									"namespaceLabel": {
-										"$ref": "94b3b29efcc645088670deb1e80f40bf"
+										"$ref": "d2e2dade85454ce48b56758cc8afc7b7"
 									},
 									"propertyLabel": {
-										"$ref": "302e0febb0a94549a95a5e0d18d1486a"
+										"$ref": "9d74ba51f3334310b5c2ff2fafe81e9a"
 									}
 								},
 								{
 									"_type": "UMLAttributeCompartmentView",
-									"_id": "9f0d1d10e7f84045b1a109857f573df9",
+									"_id": "568c482df0c04a8d9d1911e27872c492",
 									"_parent": {
-										"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+										"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 									},
 									"model": {
-										"$ref": "1e023de65ca04b458840df4cd21c927e"
+										"$ref": "b674d4a8123641c09a7500b3854b4b66"
 									},
 									"subViews": [
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiVR5rGKxQGx4=",
+											"_id": "AAAAAAGiVSKzOKy2EMY=",
 											"_parent": {
-												"$ref": "9f0d1d10e7f84045b1a109857f573df9"
+												"$ref": "568c482df0c04a8d9d1911e27872c492"
 											},
 											"model": {
-												"$ref": "b6d4170670aa40a29767c8448e0bc464"
+												"$ref": "7c39d6f8957e4440b29684439ab12787"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -460,17 +460,17 @@
 											"top": 317,
 											"width": 351,
 											"height": 20,
-											"text": "+устройство: str",
+											"text": "+device: str",
 											"horizontalAlignment": 0
 										},
 										{
 											"_type": "UMLAttributeView",
-											"_id": "AAAAAAGiVR5rGKxT1ks=",
+											"_id": "AAAAAAGiVSKzOKy5dCE=",
 											"_parent": {
-												"$ref": "9f0d1d10e7f84045b1a109857f573df9"
+												"$ref": "568c482df0c04a8d9d1911e27872c492"
 											},
 											"model": {
-												"$ref": "34aef607fd91432489219ec929d17191"
+												"$ref": "44afd19a989940688f9ad1747ed4dcfc"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -480,7 +480,7 @@
 											"top": 339,
 											"width": 351,
 											"height": 20,
-											"text": "-__цена_запчастей: Decimal",
+											"text": "-__parts_cost: Decimal",
 											"horizontalAlignment": 0
 										}
 									],
@@ -496,22 +496,22 @@
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
-									"_id": "96b5c20e99bd40d3afc027956e37a0fa",
+									"_id": "0995beac4a0a43d6bfd6bcccf7ff900a",
 									"_parent": {
-										"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+										"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 									},
 									"model": {
-										"$ref": "1e023de65ca04b458840df4cd21c927e"
+										"$ref": "b674d4a8123641c09a7500b3854b4b66"
 									},
 									"subViews": [
 										{
 											"_type": "UMLOperationView",
-											"_id": "AAAAAAGiVR5rGaxWfKc=",
+											"_id": "AAAAAAGiVSKzOKy8J3k=",
 											"_parent": {
-												"$ref": "96b5c20e99bd40d3afc027956e37a0fa"
+												"$ref": "0995beac4a0a43d6bfd6bcccf7ff900a"
 											},
 											"model": {
-												"$ref": "772ed30377e54e6395bf73f9b8e90575"
+												"$ref": "a7b696b3fe934db4a83048511d8f29e3"
 											},
 											"lineColor": "#171717",
 											"fontColor": "#171717",
@@ -537,12 +537,12 @@
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
-									"_id": "f2e1c68bffba4147aa65cd84b126b8e1",
+									"_id": "8344d30d356f4d8bb63c908842f66e7c",
 									"_parent": {
-										"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+										"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 									},
 									"model": {
-										"$ref": "1e023de65ca04b458840df4cd21c927e"
+										"$ref": "b674d4a8123641c09a7500b3854b4b66"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -557,12 +557,12 @@
 								},
 								{
 									"_type": "UMLTemplateParameterCompartmentView",
-									"_id": "21ce39383d76422bbf1a1e9d4b2a15ed",
+									"_id": "025e8777c47143cf99af37703877cae4",
 									"_parent": {
-										"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+										"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 									},
 									"model": {
-										"$ref": "1e023de65ca04b458840df4cd21c927e"
+										"$ref": "b674d4a8123641c09a7500b3854b4b66"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -588,39 +588,39 @@
 							"height": 132,
 							"showProperty": false,
 							"nameCompartment": {
-								"$ref": "3381d666608a4027a0c8beadf0f94ebe"
+								"$ref": "e52a7fb0db0b48ea805c7b2604b3f976"
 							},
 							"attributeCompartment": {
-								"$ref": "9f0d1d10e7f84045b1a109857f573df9"
+								"$ref": "568c482df0c04a8d9d1911e27872c492"
 							},
 							"operationCompartment": {
-								"$ref": "96b5c20e99bd40d3afc027956e37a0fa"
+								"$ref": "0995beac4a0a43d6bfd6bcccf7ff900a"
 							},
 							"receptionCompartment": {
-								"$ref": "f2e1c68bffba4147aa65cd84b126b8e1"
+								"$ref": "8344d30d356f4d8bb63c908842f66e7c"
 							},
 							"templateParameterCompartment": {
-								"$ref": "21ce39383d76422bbf1a1e9d4b2a15ed"
+								"$ref": "025e8777c47143cf99af37703877cae4"
 							}
 						},
 						{
 							"_type": "UMLGeneralizationView",
-							"_id": "8d35729d8da3466582f3cfaea4f1d886",
+							"_id": "592fdcfa005b4060a3737734daf86941",
 							"_parent": {
-								"$ref": "bfadc1c768b54d62968fe5298ce8687a"
+								"$ref": "94e6c918b4864dba9ac1e2393ef5bfe0"
 							},
 							"model": {
-								"$ref": "15780f1e7163442abc3f8c233f8232b6"
+								"$ref": "07b66d1953f145958c889b43cc65ede8"
 							},
 							"subViews": [
 								{
 									"_type": "EdgeLabelView",
-									"_id": "5ff5a35450ae452b83bc3ed007e7e9d4",
+									"_id": "7baf614e10a441a7950188b4c596517c",
 									"_parent": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"model": {
-										"$ref": "15780f1e7163442abc3f8c233f8232b6"
+										"$ref": "07b66d1953f145958c889b43cc65ede8"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -634,18 +634,18 @@
 									"alpha": 1.5707963267948966,
 									"distance": 15,
 									"hostEdge": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"edgePosition": 1
 								},
 								{
 									"_type": "EdgeLabelView",
-									"_id": "5ecfe3bd61c74f308e612fed935e16fd",
+									"_id": "c1e6dc35574a45e7b1bfa0e651f5043a",
 									"_parent": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"model": {
-										"$ref": "15780f1e7163442abc3f8c233f8232b6"
+										"$ref": "07b66d1953f145958c889b43cc65ede8"
 									},
 									"visible": null,
 									"lineColor": "#171717",
@@ -659,18 +659,18 @@
 									"alpha": 1.5707963267948966,
 									"distance": 30,
 									"hostEdge": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"edgePosition": 1
 								},
 								{
 									"_type": "EdgeLabelView",
-									"_id": "a55ef2776e3746f79b89c434f228c786",
+									"_id": "66fcc142a5c049b4a76e38e29af78dc6",
 									"_parent": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"model": {
-										"$ref": "15780f1e7163442abc3f8c233f8232b6"
+										"$ref": "07b66d1953f145958c889b43cc65ede8"
 									},
 									"visible": false,
 									"lineColor": "#171717",
@@ -684,7 +684,7 @@
 									"alpha": -1.5707963267948966,
 									"distance": 15,
 									"hostEdge": {
-										"$ref": "8d35729d8da3466582f3cfaea4f1d886"
+										"$ref": "592fdcfa005b4060a3737734daf86941"
 									},
 									"edgePosition": 1
 								}
@@ -695,60 +695,60 @@
 							"parentStyle": false,
 							"showShadow": false,
 							"head": {
-								"$ref": "7c5e84130cc541a1a311dc7126cd0619"
+								"$ref": "3184c781fc364ba089d967ecdf4bd545"
 							},
 							"tail": {
-								"$ref": "dfbb948b6c724433aa6bbc4e9dea3486"
+								"$ref": "e150a3aaf15d43d98e884c1faaa67f3b"
 							},
 							"lineStyle": 1,
 							"points": "270:279;270:179",
 							"showProperty": false,
 							"nameLabel": {
-								"$ref": "5ff5a35450ae452b83bc3ed007e7e9d4"
+								"$ref": "7baf614e10a441a7950188b4c596517c"
 							},
 							"stereotypeLabel": {
-								"$ref": "5ecfe3bd61c74f308e612fed935e16fd"
+								"$ref": "c1e6dc35574a45e7b1bfa0e651f5043a"
 							},
 							"propertyLabel": {
-								"$ref": "a55ef2776e3746f79b89c434f228c786"
+								"$ref": "66fcc142a5c049b4a76e38e29af78dc6"
 							}
 						}
 					]
 				},
 				{
 					"_type": "UMLClass",
-					"_id": "1da6f457af3f45adbb47b9fedc18dcb1",
+					"_id": "9fad945b30904d5096f8ab17572809b2",
 					"_parent": {
-						"$ref": "050f4e2484884c41b6928f34f2f29748"
+						"$ref": "7fa655f208dc425580562d3dbe93494e"
 					},
 					"name": "Заказ",
 					"documentation": "Базовый заказ с номером, клиентом и ценой работ.",
 					"attributes": [
 						{
 							"_type": "UMLAttribute",
-							"_id": "833857f3b8aa4275ace9f6ed910569b2",
+							"_id": "7dd53176b2fa420c9bca6cfb78f48802",
 							"_parent": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							},
-							"name": "номер",
+							"name": "order_number",
 							"type": "str"
 						},
 						{
 							"_type": "UMLAttribute",
-							"_id": "ad7d403dfe444dc08c01034bc35e2909",
+							"_id": "bc4729ca07d94fbd8563c3aa2f87b87c",
 							"_parent": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							},
-							"name": "клиент",
+							"name": "customer_name",
 							"type": "str"
 						},
 						{
 							"_type": "UMLAttribute",
-							"_id": "279dcdf05a33457c8ac517a8785fb920",
+							"_id": "b7eb362c1e4e4274baf31e2edf085c88",
 							"_parent": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							},
-							"name": "__цена_работ",
+							"name": "__labor_cost",
 							"visibility": "private",
 							"type": "Decimal"
 						}
@@ -756,18 +756,18 @@
 					"operations": [
 						{
 							"_type": "UMLOperation",
-							"_id": "b700fc2432ae415692b769b3b466c630",
+							"_id": "b7b820799d584c93b79b8ae6f93abb12",
 							"_parent": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							},
 							"name": "рассчитать_стоимость",
 							"documentation": "Возвращает цену работ.",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
-									"_id": "a945cc1de3494772854bbc4d4c3b73a4",
+									"_id": "e8acf22ccde447eab399597e0ea33a90",
 									"_parent": {
-										"$ref": "b700fc2432ae415692b769b3b466c630"
+										"$ref": "b7b820799d584c93b79b8ae6f93abb12"
 									},
 									"type": "Decimal",
 									"direction": "return"
@@ -778,24 +778,24 @@
 				},
 				{
 					"_type": "UMLClass",
-					"_id": "1e023de65ca04b458840df4cd21c927e",
+					"_id": "b674d4a8123641c09a7500b3854b4b66",
 					"_parent": {
-						"$ref": "050f4e2484884c41b6928f34f2f29748"
+						"$ref": "7fa655f208dc425580562d3dbe93494e"
 					},
 					"name": "ЗаказНаРемонт",
 					"ownedElements": [
 						{
 							"_type": "UMLGeneralization",
-							"_id": "15780f1e7163442abc3f8c233f8232b6",
+							"_id": "07b66d1953f145958c889b43cc65ede8",
 							"_parent": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
 							"documentation": "Заказ на ремонт наследует реквизиты заказа и переопределяет расчёт.",
 							"source": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
 							"target": {
-								"$ref": "1da6f457af3f45adbb47b9fedc18dcb1"
+								"$ref": "9fad945b30904d5096f8ab17572809b2"
 							}
 						}
 					],
@@ -803,20 +803,20 @@
 					"attributes": [
 						{
 							"_type": "UMLAttribute",
-							"_id": "b6d4170670aa40a29767c8448e0bc464",
+							"_id": "7c39d6f8957e4440b29684439ab12787",
 							"_parent": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
-							"name": "устройство",
+							"name": "device",
 							"type": "str"
 						},
 						{
 							"_type": "UMLAttribute",
-							"_id": "34aef607fd91432489219ec929d17191",
+							"_id": "44afd19a989940688f9ad1747ed4dcfc",
 							"_parent": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
-							"name": "__цена_запчастей",
+							"name": "__parts_cost",
 							"visibility": "private",
 							"type": "Decimal"
 						}
@@ -824,18 +824,18 @@
 					"operations": [
 						{
 							"_type": "UMLOperation",
-							"_id": "772ed30377e54e6395bf73f9b8e90575",
+							"_id": "a7b696b3fe934db4a83048511d8f29e3",
 							"_parent": {
-								"$ref": "1e023de65ca04b458840df4cd21c927e"
+								"$ref": "b674d4a8123641c09a7500b3854b4b66"
 							},
 							"name": "рассчитать_стоимость",
 							"documentation": "Складывает цену работ и цену запчастей.",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
-									"_id": "20ef71780d3647098b2dc7ec15825c1a",
+									"_id": "8ce9574bef374164b6daa112f9087ef4",
 									"_parent": {
-										"$ref": "772ed30377e54e6395bf73f9b8e90575"
+										"$ref": "a7b696b3fe934db4a83048511d8f29e3"
 									},
 									"type": "Decimal",
 									"direction": "return"
