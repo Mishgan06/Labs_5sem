@@ -1,0 +1,5859 @@
+{
+	"_type": "Project",
+	"_id": "504cd9b909c04773959e965cabd04650",
+	"name": "Мастерская ремонта техники — ЛР3",
+	"ownedElements": [
+		{
+			"_type": "ERDDataModel",
+			"_id": "679649b336eb429eafd97c1726d5b1c7",
+			"_parent": {
+				"$ref": "504cd9b909c04773959e965cabd04650"
+			},
+			"name": "DataModal",
+			"ownedElements": [
+				{
+					"_type": "ERDDiagram",
+					"_id": "6ed2863026264ed48249eb5d9402dce4",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "ERDDiagram",
+					"documentation": "Ключи и типы данных MySQL. Каталог техники, заказ, история записей на приём и состав сметы.",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "ERDEntityView",
+							"_id": "5b67a2f95b654e8bbd56473dd1e69ca5",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "59685305fba3481594dea454c5e4e5dd",
+									"_parent": {
+										"$ref": "5b67a2f95b654e8bbd56473dd1e69ca5"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 66,
+									"width": 290.2958984375,
+									"height": 17,
+									"text": "Типы техники"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "e64db440ab3144b893396cdb9a1f01a5",
+									"_parent": {
+										"$ref": "5b67a2f95b654e8bbd56473dd1e69ca5"
+									},
+									"model": {
+										"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5r5pj97Q=",
+											"_parent": {
+												"$ref": "e64db440ab3144b893396cdb9a1f01a5"
+											},
+											"model": {
+												"$ref": "5ea127d1b5f74bd4bbe51298ec60115c"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 93,
+											"width": 280.2958984375,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5r5pm/ak=",
+											"_parent": {
+												"$ref": "e64db440ab3144b893396cdb9a1f01a5"
+											},
+											"model": {
+												"$ref": "21e9cfca145e4140bf5952ab5c28b90f"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 112,
+											"width": 280.2958984375,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 88,
+									"width": 290.2958984375,
+									"height": 46
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 24,
+							"top": 61,
+							"width": 290.2958984375,
+							"height": 80,
+							"nameLabel": {
+								"$ref": "59685305fba3481594dea454c5e4e5dd"
+							},
+							"columnCompartment": {
+								"$ref": "e64db440ab3144b893396cdb9a1f01a5"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "e3cd8c6b9bf24d64bb365c4a77fca82a",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "48e28cf51c964e62bb7d81e3947a2c70",
+									"_parent": {
+										"$ref": "e3cd8c6b9bf24d64bb365c4a77fca82a"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 236,
+									"width": 307.63623046875,
+									"height": 17,
+									"text": "Модели техники"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "2e2ed13d158c446b90bf84c19ee407c8",
+									"_parent": {
+										"$ref": "e3cd8c6b9bf24d64bb365c4a77fca82a"
+									},
+									"model": {
+										"$ref": "675f7f74bdf541138802dfc755a405ce"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJpq+5o=",
+											"_parent": {
+												"$ref": "2e2ed13d158c446b90bf84c19ee407c8"
+											},
+											"model": {
+												"$ref": "75dcc4c35f2c48f8b7e5ddc7c9f9f460"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 263,
+											"width": 297.63623046875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJptbS4=",
+											"_parent": {
+												"$ref": "2e2ed13d158c446b90bf84c19ee407c8"
+											},
+											"model": {
+												"$ref": "3b1ffa3113d84c359da295ad43223ca6"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 282,
+											"width": 297.63623046875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJpwuQU=",
+											"_parent": {
+												"$ref": "2e2ed13d158c446b90bf84c19ee407c8"
+											},
+											"model": {
+												"$ref": "f3d911db603d499985e2f3bc373894c6"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 301,
+											"width": 297.63623046875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJpzrOw=",
+											"_parent": {
+												"$ref": "2e2ed13d158c446b90bf84c19ee407c8"
+											},
+											"model": {
+												"$ref": "58577395b7d840a7ab954d5a135b32e1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 320,
+											"width": 297.63623046875,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 258,
+									"width": 307.63623046875,
+									"height": 84
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 24,
+							"top": 231,
+							"width": 307.63623046875,
+							"height": 126,
+							"nameLabel": {
+								"$ref": "48e28cf51c964e62bb7d81e3947a2c70"
+							},
+							"columnCompartment": {
+								"$ref": "2e2ed13d158c446b90bf84c19ee407c8"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "8ad2bbdad7e347a3881bbb25d63d203a",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "a1a39853abd14a38aa122af649fc180a",
+									"_parent": {
+										"$ref": "8ad2bbdad7e347a3881bbb25d63d203a"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 419,
+									"width": 324.76904296875,
+									"height": 17,
+									"text": "Устройства"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "594d072ca18e48a3b2acab186f83cb06",
+									"_parent": {
+										"$ref": "8ad2bbdad7e347a3881bbb25d63d203a"
+									},
+									"model": {
+										"$ref": "9a2c3e5613144052b06ea1930880b814"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJp3ypg=",
+											"_parent": {
+												"$ref": "594d072ca18e48a3b2acab186f83cb06"
+											},
+											"model": {
+												"$ref": "66a66ae77ec5499f89291acb812fa074"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 446,
+											"width": 314.76904296875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJp6/V0=",
+											"_parent": {
+												"$ref": "594d072ca18e48a3b2acab186f83cb06"
+											},
+											"model": {
+												"$ref": "363610d45003406c8653627af249b7f0"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 465,
+											"width": 314.76904296875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJp9180=",
+											"_parent": {
+												"$ref": "594d072ca18e48a3b2acab186f83cb06"
+											},
+											"model": {
+												"$ref": "4985c8df5d8245df842855a20d5b36c8"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 484,
+											"width": 314.76904296875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJqAA8s=",
+											"_parent": {
+												"$ref": "594d072ca18e48a3b2acab186f83cb06"
+											},
+											"model": {
+												"$ref": "fc4ea3d2a5f04d1aaf78874c88a1b355"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 503,
+											"width": 314.76904296875,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 441,
+									"width": 324.76904296875,
+									"height": 84
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 24,
+							"top": 414,
+							"width": 324.76904296875,
+							"height": 122,
+							"nameLabel": {
+								"$ref": "a1a39853abd14a38aa122af649fc180a"
+							},
+							"columnCompartment": {
+								"$ref": "594d072ca18e48a3b2acab186f83cb06"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "f1dbf1e3eba04b83b8cf790f541a5f7c",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "cb867710acaa4126ae0bc6d1d0758b9f",
+									"_parent": {
+										"$ref": "f1dbf1e3eba04b83b8cf790f541a5f7c"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 66,
+									"width": 330,
+									"height": 17,
+									"text": "Клиенты"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "817ec1348e3c40e1a97ee0ddd61a57c5",
+									"_parent": {
+										"$ref": "f1dbf1e3eba04b83b8cf790f541a5f7c"
+									},
+									"model": {
+										"$ref": "eba0f3068abc4ea192d5393d7689222e"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJqEvxY=",
+											"_parent": {
+												"$ref": "817ec1348e3c40e1a97ee0ddd61a57c5"
+											},
+											"model": {
+												"$ref": "675a9e143e9d4145aaa63f9029bca586"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 93,
+											"width": 320,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJqHhZA=",
+											"_parent": {
+												"$ref": "817ec1348e3c40e1a97ee0ddd61a57c5"
+											},
+											"model": {
+												"$ref": "60b57e06099148e29cbbde0896da26c5"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 112,
+											"width": 320,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sJqKSsM=",
+											"_parent": {
+												"$ref": "817ec1348e3c40e1a97ee0ddd61a57c5"
+											},
+											"model": {
+												"$ref": "8bf5d1e56e0646e389996019c4f6dbc1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 131,
+											"width": 320,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqNo10=",
+											"_parent": {
+												"$ref": "817ec1348e3c40e1a97ee0ddd61a57c5"
+											},
+											"model": {
+												"$ref": "45d1d5342c4f4b898dca456b7fa93796"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 150,
+											"width": 320,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 88,
+									"width": 330,
+									"height": 84
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 398,
+							"top": 61,
+							"width": 330,
+							"height": 143,
+							"nameLabel": {
+								"$ref": "cb867710acaa4126ae0bc6d1d0758b9f"
+							},
+							"columnCompartment": {
+								"$ref": "817ec1348e3c40e1a97ee0ddd61a57c5"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "58eb0b87a1574454a89168acc1e8bc6e",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "c1edb179eccc4e6492778509bff02eee"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "3db0c44266914476811182963a8afb65",
+									"_parent": {
+										"$ref": "58eb0b87a1574454a89168acc1e8bc6e"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 47,
+									"width": 307,
+									"height": 17,
+									"text": "Должности"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "10e18de64c32425c8757f6b4decd8307",
+									"_parent": {
+										"$ref": "58eb0b87a1574454a89168acc1e8bc6e"
+									},
+									"model": {
+										"$ref": "c1edb179eccc4e6492778509bff02eee"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqRYRg=",
+											"_parent": {
+												"$ref": "10e18de64c32425c8757f6b4decd8307"
+											},
+											"model": {
+												"$ref": "9e155443494040ebb66a85d9a343efcc"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 74,
+											"width": 297,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqUiaM=",
+											"_parent": {
+												"$ref": "10e18de64c32425c8757f6b4decd8307"
+											},
+											"model": {
+												"$ref": "968a2d7f78734cfbb63cb203feb9ded9"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 93,
+											"width": 297,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqXwck=",
+											"_parent": {
+												"$ref": "10e18de64c32425c8757f6b4decd8307"
+											},
+											"model": {
+												"$ref": "d178129679b94286bbf929b122b50450"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 112,
+											"width": 297,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 69,
+									"width": 307,
+									"height": 65
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 42,
+							"width": 307,
+							"height": 95,
+							"nameLabel": {
+								"$ref": "3db0c44266914476811182963a8afb65"
+							},
+							"columnCompartment": {
+								"$ref": "10e18de64c32425c8757f6b4decd8307"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "0d27c78dbf6c45678df47be54fd55e48",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "14e21e156dc945e48c121ced9d386e95",
+									"_parent": {
+										"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 216,
+									"width": 333.5595703125,
+									"height": 17,
+									"text": "Сотрудники"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "230c835b7ad248f381fd09002707b248",
+									"_parent": {
+										"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+									},
+									"model": {
+										"$ref": "8e5772304f474a7c8ba3a992f9971855"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqb+Uk=",
+											"_parent": {
+												"$ref": "230c835b7ad248f381fd09002707b248"
+											},
+											"model": {
+												"$ref": "d99979e4cd414a229ee75c1ea0f5f32b"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 243,
+											"width": 323.5595703125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqePn4=",
+											"_parent": {
+												"$ref": "230c835b7ad248f381fd09002707b248"
+											},
+											"model": {
+												"$ref": "f221033a0251497181250e887ac2e440"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 262,
+											"width": 323.5595703125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqhO9s=",
+											"_parent": {
+												"$ref": "230c835b7ad248f381fd09002707b248"
+											},
+											"model": {
+												"$ref": "5d7a4de3b6c94313b6d9a6f4eeb74550"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 281,
+											"width": 323.5595703125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqkOSI=",
+											"_parent": {
+												"$ref": "230c835b7ad248f381fd09002707b248"
+											},
+											"model": {
+												"$ref": "7ce7fae9c6bb4586bbcad2e0f4fb69ce"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 300,
+											"width": 323.5595703125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqnw1Y=",
+											"_parent": {
+												"$ref": "230c835b7ad248f381fd09002707b248"
+											},
+											"model": {
+												"$ref": "179e4fb5a903492aaf9f1bb6a67afad8"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 319,
+											"width": 323.5595703125,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 238,
+									"width": 333.5595703125,
+									"height": 103
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 211,
+							"width": 333.5595703125,
+							"height": 154,
+							"nameLabel": {
+								"$ref": "14e21e156dc945e48c121ced9d386e95"
+							},
+							"columnCompartment": {
+								"$ref": "230c835b7ad248f381fd09002707b248"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "b099d26c7a0340c8962a3a0ebea4ed0b",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "93462febe1144038844f8af43126c17c"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "ec78504200c9484188aea86627659a54",
+									"_parent": {
+										"$ref": "b099d26c7a0340c8962a3a0ebea4ed0b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 612,
+									"width": 290.2958984375,
+									"height": 17,
+									"text": "Статусы заказов"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "db4388c7e7c847d5bbe9c65ef4b7049c",
+									"_parent": {
+										"$ref": "b099d26c7a0340c8962a3a0ebea4ed0b"
+									},
+									"model": {
+										"$ref": "93462febe1144038844f8af43126c17c"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZqrJwA=",
+											"_parent": {
+												"$ref": "db4388c7e7c847d5bbe9c65ef4b7049c"
+											},
+											"model": {
+												"$ref": "a7c719b0459a422c899e913dce5f9803"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 639,
+											"width": 280.2958984375,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sZquHDA=",
+											"_parent": {
+												"$ref": "db4388c7e7c847d5bbe9c65ef4b7049c"
+											},
+											"model": {
+												"$ref": "f04959a0dbf647b8bc158a3767ede106"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 658,
+											"width": 280.2958984375,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 634,
+									"width": 290.2958984375,
+									"height": 46
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 24,
+							"top": 607,
+							"width": 290.2958984375,
+							"height": 88,
+							"nameLabel": {
+								"$ref": "ec78504200c9484188aea86627659a54"
+							},
+							"columnCompartment": {
+								"$ref": "db4388c7e7c847d5bbe9c65ef4b7049c"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "5a49dd78cc9b46889f90eda433f80ff7",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "4aa28b7458624a0ebdad6db07fc8b09c",
+									"_parent": {
+										"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 435,
+									"width": 338.7890625,
+									"height": 17,
+									"text": "Заказы на ремонт"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "8f4674a89a5049c3a093dda1ba4b9da9",
+									"_parent": {
+										"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+									},
+									"model": {
+										"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5spqyFhw=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "e1801959dbf5406babef926ea58360e8"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 462,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5spq1Wu8=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "a2cbe4a132ae41fe9640e4af1b9142a6"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 481,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5spq4TnU=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "3fe66bf369d8422397fcd9765454360d"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 500,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5spq7jCM=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "a6306a174c8945b4bbbc61494bb3c505"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 519,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5spq+H18=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "364f685e090f4a3da735346a8480d30b"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 538,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sprBX5s=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "93a0802a25c248ebbce339d6c41dba2c"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 557,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sprEPpU=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "9fb49aa80d394725bfb64f183b7762a1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 576,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sprHq4o=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "d839df5649a940e88117d7c3baaf5242"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 595,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sprKKsU=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "7897356654484118969e0d1e2f37b855"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 614,
+											"width": 328.7890625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5sprNsuI=",
+											"_parent": {
+												"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+											},
+											"model": {
+												"$ref": "347badd0b9ad42c5957872b6cb176f85"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 633,
+											"width": 328.7890625,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 457,
+									"width": 338.7890625,
+									"height": 198
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 398,
+							"top": 430,
+							"width": 338.7890625,
+							"height": 242,
+							"nameLabel": {
+								"$ref": "4aa28b7458624a0ebdad6db07fc8b09c"
+							},
+							"columnCompartment": {
+								"$ref": "8f4674a89a5049c3a093dda1ba4b9da9"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "af0236a3fd5741378ac1a7ce777100aa",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "f03a1476469b4fb59284f22216d5b009"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "edde674fcc2f41a8a0b0795cc783230a",
+									"_parent": {
+										"$ref": "af0236a3fd5741378ac1a7ce777100aa"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 799,
+									"width": 266.74658203125,
+									"height": 17,
+									"text": "Интервалы приёма"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "6c20301821ce499f8725605e33d912aa",
+									"_parent": {
+										"$ref": "af0236a3fd5741378ac1a7ce777100aa"
+									},
+									"model": {
+										"$ref": "f03a1476469b4fb59284f22216d5b009"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rR+kA=",
+											"_parent": {
+												"$ref": "6c20301821ce499f8725605e33d912aa"
+											},
+											"model": {
+												"$ref": "595085306a8c4dcabeaf47012b9a2e11"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 826,
+											"width": 256.74658203125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rU+MY=",
+											"_parent": {
+												"$ref": "6c20301821ce499f8725605e33d912aa"
+											},
+											"model": {
+												"$ref": "6ec942feccd341fc93156a15dfe59cb7"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 845,
+											"width": 256.74658203125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rXkcU=",
+											"_parent": {
+												"$ref": "6c20301821ce499f8725605e33d912aa"
+											},
+											"model": {
+												"$ref": "d83f3e44f83e42cda9c52bb6a85df309"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 29,
+											"top": 864,
+											"width": 256.74658203125,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 24,
+									"top": 821,
+									"width": 266.74658203125,
+									"height": 65
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 24,
+							"top": 794,
+							"width": 266.74658203125,
+							"height": 108,
+							"nameLabel": {
+								"$ref": "edde674fcc2f41a8a0b0795cc783230a"
+							},
+							"columnCompartment": {
+								"$ref": "6c20301821ce499f8725605e33d912aa"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "af11ef0c932f44f6881a37ca3f6a9c89",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "05dedf5fdfdc4347ab18c8eca848ab2f",
+									"_parent": {
+										"$ref": "af11ef0c932f44f6881a37ca3f6a9c89"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 795,
+									"width": 338,
+									"height": 17,
+									"text": "Записи на приём"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "7de84fcbb4534d5b9757943f0de914ba",
+									"_parent": {
+										"$ref": "af11ef0c932f44f6881a37ca3f6a9c89"
+									},
+									"model": {
+										"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rblyk=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "b180528b9db74572b2142a7568ea57f1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 822,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5reii0=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "6062edc5ac1c413b9e5e6c0b1bc966ea"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 841,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rhzwo=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "26f593a48ff14e0582682e8a8659c7fa"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 860,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rkAz4=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "f7c9036743674e38bd717ed407cc775f"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 879,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rnKec=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "ff5bcc05825e4d9f814190cb42d2f1d1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 898,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rqOIg=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "36159b49cb794a65be3cc6693574ceff"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 917,
+											"width": 328,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5s5rtKGk=",
+											"_parent": {
+												"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+											},
+											"model": {
+												"$ref": "0f0cfb2c853c424b8fa38584f0656000"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 403,
+											"top": 936,
+											"width": 328,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 398,
+									"top": 817,
+									"width": 338,
+									"height": 141
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 398,
+							"top": 790,
+							"width": 338,
+							"height": 181,
+							"nameLabel": {
+								"$ref": "05dedf5fdfdc4347ab18c8eca848ab2f"
+							},
+							"columnCompartment": {
+								"$ref": "7de84fcbb4534d5b9757943f0de914ba"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "7a4ddab6753340eebf71b9b86532c7a4",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "2a4faeb1542e4b538d08514c1b9b3532",
+									"_parent": {
+										"$ref": "7a4ddab6753340eebf71b9b86532c7a4"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 216,
+									"width": 310,
+									"height": 17,
+									"text": "Результаты диагностики"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "8a5f558250bc44469f27eeb6be05089f",
+									"_parent": {
+										"$ref": "7a4ddab6753340eebf71b9b86532c7a4"
+									},
+									"model": {
+										"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJrxSUM=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "f6e46e4d461e4051a051ae4a3a0d23c9"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 243,
+											"width": 300,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJr0cKo=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "bb341896a9194d05bf966aac2a838ce1"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 262,
+											"width": 300,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJr3HKQ=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "1dbb3368443742a0ae18ae1efbe003ed"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 281,
+											"width": 300,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJr6/n8=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "494c08a9da5241dcbba0b33ab6eaa503"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 300,
+											"width": 300,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJr9q3w=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "34a02db4d6a8408080e21fcea2c1b215"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 319,
+											"width": 300,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsAUL4=",
+											"_parent": {
+												"$ref": "8a5f558250bc44469f27eeb6be05089f"
+											},
+											"model": {
+												"$ref": "fcb714544c5645fdbafe08ebb1fe1955"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 338,
+											"width": 300,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 238,
+									"width": 310,
+									"height": 122
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 1232,
+							"top": 211,
+							"width": 310,
+							"height": 165,
+							"nameLabel": {
+								"$ref": "2a4faeb1542e4b538d08514c1b9b3532"
+							},
+							"columnCompartment": {
+								"$ref": "8a5f558250bc44469f27eeb6be05089f"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "635b07676bcf4b62974d03c04632c31b",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "2f2ac18fd969417597985b644e2d5da9",
+									"_parent": {
+										"$ref": "635b07676bcf4b62974d03c04632c31b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 476,
+									"width": 329.28466796875,
+									"height": 17,
+									"text": "Оплаты"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "e10598833a6a4fbf9a2fdbe1e4c14d45",
+									"_parent": {
+										"$ref": "635b07676bcf4b62974d03c04632c31b"
+									},
+									"model": {
+										"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsEgfI=",
+											"_parent": {
+												"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+											},
+											"model": {
+												"$ref": "2c2d90aa652c477b8f81480dcfd3d493"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 503,
+											"width": 319.28466796875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsHu6E=",
+											"_parent": {
+												"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+											},
+											"model": {
+												"$ref": "fce54d18471a4c75ae567c2711bdf0a6"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 522,
+											"width": 319.28466796875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsK3/U=",
+											"_parent": {
+												"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+											},
+											"model": {
+												"$ref": "f7e815532f1a495b85a6fb2d5ab946db"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 541,
+											"width": 319.28466796875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsNkUc=",
+											"_parent": {
+												"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+											},
+											"model": {
+												"$ref": "5fab903a28c747898cfc7e7afb357c72"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 560,
+											"width": 319.28466796875,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tJsQnnM=",
+											"_parent": {
+												"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+											},
+											"model": {
+												"$ref": "71a84d8c5bb347a5926f1079e24bc5ab"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 579,
+											"width": 319.28466796875,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 498,
+									"width": 329.28466796875,
+									"height": 103
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 471,
+							"width": 329.28466796875,
+							"height": 135,
+							"nameLabel": {
+								"$ref": "2f2ac18fd969417597985b644e2d5da9"
+							},
+							"columnCompartment": {
+								"$ref": "e10598833a6a4fbf9a2fdbe1e4c14d45"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "e091952426c44efe9adb83c1e268cc41",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "09689e0a78f648ed97497035531fca5b",
+									"_parent": {
+										"$ref": "e091952426c44efe9adb83c1e268cc41"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 669,
+									"width": 298.181640625,
+									"height": 17,
+									"text": "Сметы"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "dbcde5ae87834d4aad145eeac9ad1b9c",
+									"_parent": {
+										"$ref": "e091952426c44efe9adb83c1e268cc41"
+									},
+									"model": {
+										"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsUXAU=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "999465a154eb4b09acf036af6371565d"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 696,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsXg94=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "f49202fde3b548999396e68639f6f649"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 715,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsaQoU=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "6cd317537e624134b949ff59e77a82ac"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 734,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsd2FM=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "fd3ceee8d9fb4367a722d50469b9dc60"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 753,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsgcuc=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "8d978da285e34f54b38315a2be8dfe90"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 772,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsjKTA=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "edbc869d68b24f77b7ddc1a8a9b221d0"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 791,
+											"width": 288.181640625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsm9TA=",
+											"_parent": {
+												"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+											},
+											"model": {
+												"$ref": "d7f83bf1473540c78544e39b2c37a837"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 810,
+											"width": 288.181640625,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 691,
+									"width": 298.181640625,
+									"height": 141
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 664,
+							"width": 298.181640625,
+							"height": 179,
+							"nameLabel": {
+								"$ref": "09689e0a78f648ed97497035531fca5b"
+							},
+							"columnCompartment": {
+								"$ref": "dbcde5ae87834d4aad145eeac9ad1b9c"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "5fde5a02e66a4cfb8de21b74b10c3940",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "f2cd00dc56644e519c0579019cfdbb3f",
+									"_parent": {
+										"$ref": "5fde5a02e66a4cfb8de21b74b10c3940"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 900,
+									"width": 299.75048828125,
+									"height": 17,
+									"text": "Услуги"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "c9d6a05900ba40b282faafdef2ed4119",
+									"_parent": {
+										"$ref": "5fde5a02e66a4cfb8de21b74b10c3940"
+									},
+									"model": {
+										"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsqupw=",
+											"_parent": {
+												"$ref": "c9d6a05900ba40b282faafdef2ed4119"
+											},
+											"model": {
+												"$ref": "54c6fb4f2bb94b528f6a0cff30413b41"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 927,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZstTIw=",
+											"_parent": {
+												"$ref": "c9d6a05900ba40b282faafdef2ed4119"
+											},
+											"model": {
+												"$ref": "97eeee59141a47248d47d571e54e032a"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 946,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tZsww+s=",
+											"_parent": {
+												"$ref": "c9d6a05900ba40b282faafdef2ed4119"
+											},
+											"model": {
+												"$ref": "fb8a704e98594a49b0eff4f96feb031d"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 965,
+											"width": 289.75048828125,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 922,
+									"width": 299.75048828125,
+									"height": 65
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 1232,
+							"top": 895,
+							"width": 299.75048828125,
+							"height": 100,
+							"nameLabel": {
+								"$ref": "f2cd00dc56644e519c0579019cfdbb3f"
+							},
+							"columnCompartment": {
+								"$ref": "c9d6a05900ba40b282faafdef2ed4119"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "e6bbf7c0fb2442b1b102873d4750e9b3",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "58b790078de245728556a5c82ea99c2d",
+									"_parent": {
+										"$ref": "e6bbf7c0fb2442b1b102873d4750e9b3"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 1045,
+									"width": 299.75048828125,
+									"height": 17,
+									"text": "Запасные части"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "0d56450b89c140dfba7ca8fd83a39e3f",
+									"_parent": {
+										"$ref": "e6bbf7c0fb2442b1b102873d4750e9b3"
+									},
+									"model": {
+										"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tps0pGM=",
+											"_parent": {
+												"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+											},
+											"model": {
+												"$ref": "2d0aedee5f0e4e23900a8162bd84806d"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 1072,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tps3UlU=",
+											"_parent": {
+												"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+											},
+											"model": {
+												"$ref": "c0051eb2e2114a6d9dd07a6bcf26762b"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 1091,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tps6W4I=",
+											"_parent": {
+												"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+											},
+											"model": {
+												"$ref": "9094e1415dec43a5b972a74903c385da"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 1110,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tps9epY=",
+											"_parent": {
+												"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+											},
+											"model": {
+												"$ref": "bf24b440a89a4d6cac709e3daf40dd38"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 1129,
+											"width": 289.75048828125,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5tptAtb0=",
+											"_parent": {
+												"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+											},
+											"model": {
+												"$ref": "4e52fd19914c439e9b988d210801ee64"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 1237,
+											"top": 1148,
+											"width": 289.75048828125,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 1232,
+									"top": 1067,
+									"width": 299.75048828125,
+									"height": 103
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 1232,
+							"top": 1040,
+							"width": 299.75048828125,
+							"height": 140,
+							"nameLabel": {
+								"$ref": "58b790078de245728556a5c82ea99c2d"
+							},
+							"columnCompartment": {
+								"$ref": "0d56450b89c140dfba7ca8fd83a39e3f"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "0b2ad7e1d280422899f4477cb560b5eb",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "e64037ba5daf4280bce4851afa640be3"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "e8c8bbf5212f45139dcfb9e372ea10a0",
+									"_parent": {
+										"$ref": "0b2ad7e1d280422899f4477cb560b5eb"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 900,
+									"width": 328.3134765625,
+									"height": 17,
+									"text": "Работы в смете"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "846708f6514448ebb7116159c518fcfe",
+									"_parent": {
+										"$ref": "0b2ad7e1d280422899f4477cb560b5eb"
+									},
+									"model": {
+										"$ref": "e64037ba5daf4280bce4851afa640be3"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5t5tEy1s=",
+											"_parent": {
+												"$ref": "846708f6514448ebb7116159c518fcfe"
+											},
+											"model": {
+												"$ref": "bf2cf4c5e9df4e6fa59aa7fa0b376731"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 927,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5t5tH92s=",
+											"_parent": {
+												"$ref": "846708f6514448ebb7116159c518fcfe"
+											},
+											"model": {
+												"$ref": "42b20695137e4842ba78e6fa77282dd5"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 946,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5t5tKJ/I=",
+											"_parent": {
+												"$ref": "846708f6514448ebb7116159c518fcfe"
+											},
+											"model": {
+												"$ref": "041b762847f244c48714ca4f9cf414bc"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 965,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5uJtNNYQ=",
+											"_parent": {
+												"$ref": "846708f6514448ebb7116159c518fcfe"
+											},
+											"model": {
+												"$ref": "f2a088bf709449fb92397522c6550aa8"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 984,
+											"width": 318.3134765625,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 922,
+									"width": 328.3134765625,
+									"height": 84
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 895,
+							"width": 328.3134765625,
+							"height": 119,
+							"nameLabel": {
+								"$ref": "e8c8bbf5212f45139dcfb9e372ea10a0"
+							},
+							"columnCompartment": {
+								"$ref": "846708f6514448ebb7116159c518fcfe"
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "bc75d7b36e0d4b9cb04189e9f014749c",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "30fe4b0d7890477db29f246d9aba238b",
+									"_parent": {
+										"$ref": "bc75d7b36e0d4b9cb04189e9f014749c"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;1",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 1053,
+									"width": 328.3134765625,
+									"height": 17,
+									"text": "Запчасти в смете"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "ff4d1fc1cc1a4264a50a7c2f2f099df3",
+									"_parent": {
+										"$ref": "bc75d7b36e0d4b9cb04189e9f014749c"
+									},
+									"model": {
+										"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5uJtRvU8=",
+											"_parent": {
+												"$ref": "ff4d1fc1cc1a4264a50a7c2f2f099df3"
+											},
+											"model": {
+												"$ref": "8479d9bec24f49bbbbcc4971a5cc4154"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 1080,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5uJtUa68=",
+											"_parent": {
+												"$ref": "ff4d1fc1cc1a4264a50a7c2f2f099df3"
+											},
+											"model": {
+												"$ref": "f575fd420dd64fc787498f70a9fa4b78"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 1099,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5uJtXDGk=",
+											"_parent": {
+												"$ref": "ff4d1fc1cc1a4264a50a7c2f2f099df3"
+											},
+											"model": {
+												"$ref": "d2ec35ea7faa481cb3fefc17655074ff"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 1118,
+											"width": 318.3134765625,
+											"height": 17
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiUaU5uJta6Yw=",
+											"_parent": {
+												"$ref": "ff4d1fc1cc1a4264a50a7c2f2f099df3"
+											},
+											"model": {
+												"$ref": "82315ff9b5b94f929eee3bef26211fe3"
+											},
+											"lineColor": "#171717",
+											"fontColor": "#171717",
+											"font": "Liberation Sans;17;0",
+											"parentStyle": true,
+											"left": 840,
+											"top": 1137,
+											"width": 318.3134765625,
+											"height": 17
+										}
+									],
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": true,
+									"showShadow": false,
+									"left": 835,
+									"top": 1075,
+									"width": 328.3134765625,
+									"height": 84
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"left": 835,
+							"top": 1048,
+							"width": 328.3134765625,
+							"height": 119,
+							"nameLabel": {
+								"$ref": "30fe4b0d7890477db29f246d9aba238b"
+							},
+							"columnCompartment": {
+								"$ref": "ff4d1fc1cc1a4264a50a7c2f2f099df3"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "f9efd0a4608e4dd68151861bde33dd15",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "23b15183b2d041a99e0e962429469f36"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "2af191b39f794aaaa417a0b2f7f15c98",
+									"_parent": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 164,
+									"top": 177,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "7b34d3f0c25348c2904a73c6c8a36406",
+									"_parent": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 165,
+									"top": 158,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "9f506236a6fa48f4acd70434f2ba29e9",
+									"_parent": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 165,
+									"top": 197,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "f9efd0a4608e4dd68151861bde33dd15"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "e3cd8c6b9bf24d64bb365c4a77fca82a"
+							},
+							"tail": {
+								"$ref": "5b67a2f95b654e8bbd56473dd1e69ca5"
+							},
+							"points": "150:141;150:231",
+							"nameLabel": {
+								"$ref": "2af191b39f794aaaa417a0b2f7f15c98"
+							},
+							"tailNameLabel": {
+								"$ref": "7b34d3f0c25348c2904a73c6c8a36406"
+							},
+							"headNameLabel": {
+								"$ref": "9f506236a6fa48f4acd70434f2ba29e9"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "e940072c89ea42699695d6acae52b772",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "67b1a98d84584cbeb91bbcc40de0a5e4"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "78bf11e545b64141a534545e4f283301",
+									"_parent": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 164,
+									"top": 376,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "488ded536f66460f894341619f9047c3",
+									"_parent": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 165,
+									"top": 374,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "9247f4e8b587438aad6205ac9ef29305",
+									"_parent": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 165,
+									"top": 380,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "e940072c89ea42699695d6acae52b772"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "8ad2bbdad7e347a3881bbb25d63d203a"
+							},
+							"tail": {
+								"$ref": "e3cd8c6b9bf24d64bb365c4a77fca82a"
+							},
+							"points": "150:357;150:414",
+							"nameLabel": {
+								"$ref": "78bf11e545b64141a534545e4f283301"
+							},
+							"tailNameLabel": {
+								"$ref": "488ded536f66460f894341619f9047c3"
+							},
+							"headNameLabel": {
+								"$ref": "9247f4e8b587438aad6205ac9ef29305"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "04a30959b6024fc3a5c7770744ae78e2",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "e68df85678d849daa3d3f7dac92459f2"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "8270f42c2a5148068695086e47ac941a",
+									"_parent": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 373,
+									"top": 454,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "e73fe5f783df4d2982df9201e8ce02b4",
+									"_parent": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 374,
+									"top": 454,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "5404f01ac75843b58da8f2cdb7119032",
+									"_parent": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 372,
+									"top": 454,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "04a30959b6024fc3a5c7770744ae78e2"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"tail": {
+								"$ref": "8ad2bbdad7e347a3881bbb25d63d203a"
+							},
+							"points": "349:477;398:477",
+							"nameLabel": {
+								"$ref": "8270f42c2a5148068695086e47ac941a"
+							},
+							"tailNameLabel": {
+								"$ref": "e73fe5f783df4d2982df9201e8ce02b4"
+							},
+							"headNameLabel": {
+								"$ref": "5404f01ac75843b58da8f2cdb7119032"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "6ba023ae541247af8f7adfa35094eec9",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "82edc2976b3f44a28b7538ab4c0180af"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "e6b789dcba8944e5821138910fb74b56",
+									"_parent": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 538,
+									"top": 308,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "d0f4df47b78c4bd1abb5220f7d7b2fc0",
+									"_parent": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 538,
+									"top": 221,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "b1ce9febf64940c9b75b1c79bc846c5d",
+									"_parent": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 538,
+									"top": 396,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "6ba023ae541247af8f7adfa35094eec9"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"tail": {
+								"$ref": "f1dbf1e3eba04b83b8cf790f541a5f7c"
+							},
+							"points": "523:204;523:430",
+							"nameLabel": {
+								"$ref": "e6b789dcba8944e5821138910fb74b56"
+							},
+							"tailNameLabel": {
+								"$ref": "d0f4df47b78c4bd1abb5220f7d7b2fc0"
+							},
+							"headNameLabel": {
+								"$ref": "b1ce9febf64940c9b75b1c79bc846c5d"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "bc5cf23664d544b78e6ee2e902bc5fc1",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "0222b2eea10a43fc9ae303223936883b"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "759542c34d7a4bdd8a17c5cd105555dd",
+									"_parent": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 996,
+									"top": 165,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "25c5e7e25cd9468a90fd54323ff7b25c",
+									"_parent": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 997,
+									"top": 154,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "42aaac18974c45c796fa3cf6244b0c74",
+									"_parent": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 997,
+									"top": 177,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "bc5cf23664d544b78e6ee2e902bc5fc1"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+							},
+							"tail": {
+								"$ref": "58eb0b87a1574454a89168acc1e8bc6e"
+							},
+							"points": "982:137;982:211",
+							"nameLabel": {
+								"$ref": "759542c34d7a4bdd8a17c5cd105555dd"
+							},
+							"tailNameLabel": {
+								"$ref": "25c5e7e25cd9468a90fd54323ff7b25c"
+							},
+							"headNameLabel": {
+								"$ref": "42aaac18974c45c796fa3cf6244b0c74"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "63ae19f461054f5891b176f3931c3943",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "55909558c5274ea2aff73c2b3ceb3771"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "ab03dc1bfda64b18b65dac436cb6f23d",
+									"_parent": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 737,
+									"top": 315,
+									"width": 56.146484375,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									},
+									"edgePosition": 1,
+									"text": "мастер"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "95c839fa20a5434882f0e094a78b0ca8",
+									"_parent": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 260,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "a04f4e886c5b4bfcb7bfa5ac7f2de21e",
+									"_parent": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 622,
+									"top": 396,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "63ae19f461054f5891b176f3931c3943"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"tail": {
+								"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+							},
+							"points": "835:254;766:254;766:308;607:308;607:430",
+							"nameLabel": {
+								"$ref": "ab03dc1bfda64b18b65dac436cb6f23d"
+							},
+							"tailNameLabel": {
+								"$ref": "95c839fa20a5434882f0e094a78b0ca8"
+							},
+							"headNameLabel": {
+								"$ref": "a04f4e886c5b4bfcb7bfa5ac7f2de21e"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "3aed4f37388f4f4ba8f48ea647be5555",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "f5e6c1aa559847b6b69809308556feef"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "0556411044654127996305500645e5b8",
+									"_parent": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 758,
+									"top": 382,
+									"width": 80.21875,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									},
+									"edgePosition": 1,
+									"text": "приёмщик"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "a9faa3794dab45068dbea9754f6ddb6b",
+									"_parent": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 319,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "b951149b771642a5b99dfcec1d3aa21c",
+									"_parent": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 702,
+									"top": 396,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "3aed4f37388f4f4ba8f48ea647be5555"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"tail": {
+								"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+							},
+							"points": "835:313;799:313;799:375;687:375;687:430",
+							"nameLabel": {
+								"$ref": "0556411044654127996305500645e5b8"
+							},
+							"tailNameLabel": {
+								"$ref": "a9faa3794dab45068dbea9754f6ddb6b"
+							},
+							"headNameLabel": {
+								"$ref": "b951149b771642a5b99dfcec1d3aa21c"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "59fcbb96938148b68ebdb22a90fd4e22",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "3cf382fbb9c34a17a9e20e5c1146b763"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "fe0e18c4493644979abba286cfbc9206",
+									"_parent": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 329,
+									"top": 619,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "f32ffd681f95451db330daf1813ee80b",
+									"_parent": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 339,
+									"top": 623,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "dc8b17dea57b422d9989d5888c2c8b0d",
+									"_parent": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 372,
+									"top": 587,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "59fcbb96938148b68ebdb22a90fd4e22"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"tail": {
+								"$ref": "b099d26c7a0340c8962a3a0ebea4ed0b"
+							},
+							"points": "314:646;344:646;344:610;398:610",
+							"nameLabel": {
+								"$ref": "fe0e18c4493644979abba286cfbc9206"
+							},
+							"tailNameLabel": {
+								"$ref": "f32ffd681f95451db330daf1813ee80b"
+							},
+							"headNameLabel": {
+								"$ref": "dc8b17dea57b422d9989d5888c2c8b0d"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "1577f053b16e4c558f7f6c43e266c7fe",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "a6460ce549884338bf325d46140fc892"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "6139d5bd36294e08a0fcdf16e95df33e",
+									"_parent": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 546,
+									"top": 722,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "2e56ac018a684f92b90a75ca20735f05",
+									"_parent": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 547,
+									"top": 689,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "afd2728e429a4fbc83bf89df458763bc",
+									"_parent": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 547,
+									"top": 756,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "1577f053b16e4c558f7f6c43e266c7fe"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "af11ef0c932f44f6881a37ca3f6a9c89"
+							},
+							"tail": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"points": "532:672;532:790",
+							"nameLabel": {
+								"$ref": "6139d5bd36294e08a0fcdf16e95df33e"
+							},
+							"tailNameLabel": {
+								"$ref": "2e56ac018a684f92b90a75ca20735f05"
+							},
+							"headNameLabel": {
+								"$ref": "afd2728e429a4fbc83bf89df458763bc"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "29c0e996f0c34faca932f5c1dc490a14",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "8728029d581f40aeb8ae7b9285463b3d"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "c6eed196c3534cb7936157c616425fb7",
+									"_parent": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 344,
+									"top": 816,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "963a05746eb943a58d75a6e35856e542",
+									"_parent": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 316,
+									"top": 816,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "79e5459f28cb4fe681e8b0ca6391d9c1",
+									"_parent": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 372,
+									"top": 816,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "29c0e996f0c34faca932f5c1dc490a14"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "af11ef0c932f44f6881a37ca3f6a9c89"
+							},
+							"tail": {
+								"$ref": "af0236a3fd5741378ac1a7ce777100aa"
+							},
+							"points": "291:839;398:839",
+							"nameLabel": {
+								"$ref": "c6eed196c3534cb7936157c616425fb7"
+							},
+							"tailNameLabel": {
+								"$ref": "963a05746eb943a58d75a6e35856e542"
+							},
+							"headNameLabel": {
+								"$ref": "79e5459f28cb4fe681e8b0ca6391d9c1"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "6a746fbb32254962a95673f04fa6bc78",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "38f22ef011484b63ba833e194bf2e9e5"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "295a21efbdea4755856f4caba19b077a",
+									"_parent": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1172,
+									"top": 248,
+									"width": 56.52001953125,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									},
+									"edgePosition": 1,
+									"text": "провёл"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "246e2c85eae0418580522c8002f2d97d",
+									"_parent": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1194,
+									"top": 248,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "9396741975d8433b85d1691876e9a9ff",
+									"_parent": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1206,
+									"top": 248,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "6a746fbb32254962a95673f04fa6bc78"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "7a4ddab6753340eebf71b9b86532c7a4"
+							},
+							"tail": {
+								"$ref": "0d27c78dbf6c45678df47be54fd55e48"
+							},
+							"points": "1169:271;1232:271",
+							"nameLabel": {
+								"$ref": "295a21efbdea4755856f4caba19b077a"
+							},
+							"tailNameLabel": {
+								"$ref": "246e2c85eae0418580522c8002f2d97d"
+							},
+							"headNameLabel": {
+								"$ref": "9396741975d8433b85d1691876e9a9ff"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "a6db9a8da1e646ebabeff8d5bbe2cfaa",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "3a7f4112db604d5abdf9ccc95f9b7224"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "1c0ef2d0f65b4d249d86d5ab8640c3c5",
+									"_parent": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1168,
+									"top": 381,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "fb7fabad492945d8a4dfb7b90924df42",
+									"_parent": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 762,
+									"top": 426,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "be6f797c2043470196fd311a2473e282",
+									"_parent": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1206,
+									"top": 309,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "a6db9a8da1e646ebabeff8d5bbe2cfaa"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "7a4ddab6753340eebf71b9b86532c7a4"
+							},
+							"tail": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"points": "737:449;1183:449;1183:332;1232:332",
+							"nameLabel": {
+								"$ref": "1c0ef2d0f65b4d249d86d5ab8640c3c5"
+							},
+							"tailNameLabel": {
+								"$ref": "fb7fabad492945d8a4dfb7b90924df42"
+							},
+							"headNameLabel": {
+								"$ref": "be6f797c2043470196fd311a2473e282"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "8eea26e2695b471e9d34f6b53f65d60b",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "2232cfcef2424774b908af58bc0ede21"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "656d1cb6bd7a41279601e244028a5388",
+									"_parent": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 786,
+									"top": 509,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "aa640031a587488081564bf176124cd8",
+									"_parent": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 762,
+									"top": 509,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "9279ef23edc84cb3bf2f892c3d1ea48f",
+									"_parent": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 509,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "8eea26e2695b471e9d34f6b53f65d60b"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "635b07676bcf4b62974d03c04632c31b"
+							},
+							"tail": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"points": "737:532;835:532",
+							"nameLabel": {
+								"$ref": "656d1cb6bd7a41279601e244028a5388"
+							},
+							"tailNameLabel": {
+								"$ref": "aa640031a587488081564bf176124cd8"
+							},
+							"headNameLabel": {
+								"$ref": "9279ef23edc84cb3bf2f892c3d1ea48f"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "39fdbcdb6f1a4eca8102f1e0faa8a5c5",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "c34209c6e5064b9fbbcbfb8f31dc5c6b"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "2319a88c3c794224bcc22178469b6884",
+									"_parent": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 794,
+									"top": 659,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "acf279d609ed4a238b989969999633e0",
+									"_parent": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 762,
+									"top": 599,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "0df7a19c90cb47d89d34b6f4d17fe206",
+									"_parent": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 691,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "39fdbcdb6f1a4eca8102f1e0faa8a5c5"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "e091952426c44efe9adb83c1e268cc41"
+							},
+							"tail": {
+								"$ref": "5a49dd78cc9b46889f90eda433f80ff7"
+							},
+							"points": "737:622;780:622;780:714;835:714",
+							"nameLabel": {
+								"$ref": "2319a88c3c794224bcc22178469b6884"
+							},
+							"tailNameLabel": {
+								"$ref": "acf279d609ed4a238b989969999633e0"
+							},
+							"headNameLabel": {
+								"$ref": "0df7a19c90cb47d89d34b6f4d17fe206"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "1e25b7e52c4b4c2383984f3eee343b87",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "2a285f489cb54a7e9c6afc63bcaee6c6"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "ae104b33244c42918e4c070592284eca",
+									"_parent": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 993,
+									"top": 860,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "a6207264d5c74da5aedd57e6b1b0ca24",
+									"_parent": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 994,
+									"top": 860,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "98ac69e8d8d54a77a3ac925bf77cb3b1",
+									"_parent": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 994,
+									"top": 861,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "1e25b7e52c4b4c2383984f3eee343b87"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "0b2ad7e1d280422899f4477cb560b5eb"
+							},
+							"tail": {
+								"$ref": "e091952426c44efe9adb83c1e268cc41"
+							},
+							"points": "979:843;979:895",
+							"nameLabel": {
+								"$ref": "ae104b33244c42918e4c070592284eca"
+							},
+							"tailNameLabel": {
+								"$ref": "a6207264d5c74da5aedd57e6b1b0ca24"
+							},
+							"headNameLabel": {
+								"$ref": "98ac69e8d8d54a77a3ac925bf77cb3b1"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "88b8db99ce864fde834a131931548e17",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "cd2a3592df20477eb0d6dc94f47b64ff"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "97ecfec4329c4467addeeacff5d0a4de",
+									"_parent": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 787,
+									"top": 935,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "1dc73e200c204248a6fb286adf493213",
+									"_parent": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 799,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "976798645f8f45e2840635060442d421",
+									"_parent": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 809,
+									"top": 1073,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "88b8db99ce864fde834a131931548e17"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "bc75d7b36e0d4b9cb04189e9f014749c"
+							},
+							"tail": {
+								"$ref": "e091952426c44efe9adb83c1e268cc41"
+							},
+							"points": "835:793;772:793;772:1096;835:1096",
+							"nameLabel": {
+								"$ref": "97ecfec4329c4467addeeacff5d0a4de"
+							},
+							"tailNameLabel": {
+								"$ref": "1dc73e200c204248a6fb286adf493213"
+							},
+							"headNameLabel": {
+								"$ref": "976798645f8f45e2840635060442d421"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "dbe9f78c6f7a4fe3bac6f8095825042b",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "05893d4f6ec6453f93a2018793be0e1b"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "1ab22e1cb040475088ebf741191f0026",
+									"_parent": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1196,
+									"top": 957,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "e68623eb37d74b11a6f97f2337bbdb83",
+									"_parent": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1206,
+									"top": 956,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "89d4fec07ad543f48471b08c470963d3",
+									"_parent": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1188,
+									"top": 956,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "dbe9f78c6f7a4fe3bac6f8095825042b"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "0b2ad7e1d280422899f4477cb560b5eb"
+							},
+							"tail": {
+								"$ref": "5fde5a02e66a4cfb8de21b74b10c3940"
+							},
+							"points": "1232:950;1163:950",
+							"nameLabel": {
+								"$ref": "1ab22e1cb040475088ebf741191f0026"
+							},
+							"tailNameLabel": {
+								"$ref": "e68623eb37d74b11a6f97f2337bbdb83"
+							},
+							"headNameLabel": {
+								"$ref": "89d4fec07ad543f48471b08c470963d3"
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "e56fde895577448b910da0b865e57e4c",
+							"_parent": {
+								"$ref": "6ed2863026264ed48249eb5d9402dce4"
+							},
+							"model": {
+								"$ref": "f3d82812aee24178849d99bdf085304d"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "8391218c17d44e279c926de012eee0d1",
+									"_parent": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									},
+									"visible": false,
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1196,
+									"top": 1107,
+									"height": 17,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "999898404488462c8be70ca768e412e9",
+									"_parent": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1206,
+									"top": 1106,
+									"height": 17,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "e6ad4066bfd24be69c9db1bc0301cfe9",
+									"_parent": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									},
+									"lineColor": "#171717",
+									"fontColor": "#171717",
+									"font": "Liberation Sans;17;0",
+									"parentStyle": false,
+									"showShadow": false,
+									"left": 1188,
+									"top": 1106,
+									"height": 17,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "e56fde895577448b910da0b865e57e4c"
+									}
+								}
+							],
+							"lineColor": "#171717",
+							"fontColor": "#171717",
+							"font": "Liberation Sans;17;0",
+							"parentStyle": false,
+							"showShadow": false,
+							"head": {
+								"$ref": "bc75d7b36e0d4b9cb04189e9f014749c"
+							},
+							"tail": {
+								"$ref": "e6bbf7c0fb2442b1b102873d4750e9b3"
+							},
+							"points": "1232:1100;1163:1100",
+							"nameLabel": {
+								"$ref": "8391218c17d44e279c926de012eee0d1"
+							},
+							"tailNameLabel": {
+								"$ref": "999898404488462c8be70ca768e412e9"
+							},
+							"headNameLabel": {
+								"$ref": "e6ad4066bfd24be69c9db1bc0301cfe9"
+							}
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "0975e69d7b20451a8becc2b2ea778be3",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Типы техники",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "23b15183b2d041a99e0e962429469f36",
+							"_parent": {
+								"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+							},
+							"documentation": "Поле «код_типа» хранится в таблице «Модели техники» и ссылается на таблицу «Типы техники».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "0de546759c0141e6af6739f2b419c3a1",
+								"_parent": {
+									"$ref": "23b15183b2d041a99e0e962429469f36"
+								},
+								"reference": {
+									"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "0a7bc5a024ab4fc188e3d3b6fcfb04f0",
+								"_parent": {
+									"$ref": "23b15183b2d041a99e0e962429469f36"
+								},
+								"reference": {
+									"$ref": "675f7f74bdf541138802dfc755a405ce"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "5ea127d1b5f74bd4bbe51298ec60115c",
+							"_parent": {
+								"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+							},
+							"name": "код_типа",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "21e9cfca145e4140bf5952ab5c28b90f",
+							"_parent": {
+								"$ref": "0975e69d7b20451a8becc2b2ea778be3"
+							},
+							"name": "наименование",
+							"type": "VARCHAR",
+							"length": "80",
+							"unique": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "675f7f74bdf541138802dfc755a405ce",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Модели техники",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "67b1a98d84584cbeb91bbcc40de0a5e4",
+							"_parent": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"documentation": "Поле «код_модели» хранится в таблице «Устройства» и ссылается на таблицу «Модели техники».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "187e84870cfe4f538e505d8e9e02b31e",
+								"_parent": {
+									"$ref": "67b1a98d84584cbeb91bbcc40de0a5e4"
+								},
+								"reference": {
+									"$ref": "675f7f74bdf541138802dfc755a405ce"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "ca05ed49b98940f7aed7a9286ab715ca",
+								"_parent": {
+									"$ref": "67b1a98d84584cbeb91bbcc40de0a5e4"
+								},
+								"reference": {
+									"$ref": "9a2c3e5613144052b06ea1930880b814"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Составное ограничение уникальности на тип, производителя и обозначение модели.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "75dcc4c35f2c48f8b7e5ddc7c9f9f460",
+							"_parent": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"name": "код_модели",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "3b1ffa3113d84c359da295ad43223ca6",
+							"_parent": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"name": "код_типа",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "5ea127d1b5f74bd4bbe51298ec60115c"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f3d911db603d499985e2f3bc373894c6",
+							"_parent": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"name": "производитель",
+							"type": "VARCHAR",
+							"length": "80"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "58577395b7d840a7ab954d5a135b32e1",
+							"_parent": {
+								"$ref": "675f7f74bdf541138802dfc755a405ce"
+							},
+							"name": "обозначение",
+							"type": "VARCHAR",
+							"length": "100"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "9a2c3e5613144052b06ea1930880b814",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Устройства",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "e68df85678d849daa3d3f7dac92459f2",
+							"_parent": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"documentation": "Поле «код_устройства» хранится в таблице «Заказы на ремонт» и ссылается на таблицу «Устройства».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "0d1bf8f655054698a63cb26a2c9e486a",
+								"_parent": {
+									"$ref": "e68df85678d849daa3d3f7dac92459f2"
+								},
+								"reference": {
+									"$ref": "9a2c3e5613144052b06ea1930880b814"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "4f8a1be1f1ed4a7884c6f20ae76c2974",
+								"_parent": {
+									"$ref": "e68df85678d849daa3d3f7dac92459f2"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Внутренний идентификатор используется и для устройств без читаемого серийного номера.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "66a66ae77ec5499f89291acb812fa074",
+							"_parent": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"name": "код_устройства",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "363610d45003406c8653627af249b7f0",
+							"_parent": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"name": "код_модели",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "75dcc4c35f2c48f8b7e5ddc7c9f9f460"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "4985c8df5d8245df842855a20d5b36c8",
+							"_parent": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"name": "серийный_номер",
+							"type": "VARCHAR",
+							"length": "100",
+							"nullable": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "fc4ea3d2a5f04d1aaf78874c88a1b355",
+							"_parent": {
+								"$ref": "9a2c3e5613144052b06ea1930880b814"
+							},
+							"name": "комплектация",
+							"type": "VARCHAR",
+							"length": "150",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "eba0f3068abc4ea192d5393d7689222e",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Клиенты",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "82edc2976b3f44a28b7538ab4c0180af",
+							"_parent": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"documentation": "Поле «код_клиента» хранится в таблице «Заказы на ремонт» и ссылается на таблицу «Клиенты».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "7ca9ed51cd7f42fb938400a739e6e49d",
+								"_parent": {
+									"$ref": "82edc2976b3f44a28b7538ab4c0180af"
+								},
+								"reference": {
+									"$ref": "eba0f3068abc4ea192d5393d7689222e"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "d5ec91b34a0d4e2f97025825f5ea076a",
+								"_parent": {
+									"$ref": "82edc2976b3f44a28b7538ab4c0180af"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Контактные данные заказчика. Клиент не может быть автором диагностики.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "675a9e143e9d4145aaa63f9029bca586",
+							"_parent": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"name": "код_клиента",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "60b57e06099148e29cbbde0896da26c5",
+							"_parent": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"name": "фио",
+							"type": "VARCHAR",
+							"length": "120"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "8bf5d1e56e0646e389996019c4f6dbc1",
+							"_parent": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"name": "телефон",
+							"type": "VARCHAR",
+							"length": "24"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "45d1d5342c4f4b898dca456b7fa93796",
+							"_parent": {
+								"$ref": "eba0f3068abc4ea192d5393d7689222e"
+							},
+							"name": "почта",
+							"type": "VARCHAR",
+							"length": "254",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "c1edb179eccc4e6492778509bff02eee",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Должности",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "0222b2eea10a43fc9ae303223936883b",
+							"_parent": {
+								"$ref": "c1edb179eccc4e6492778509bff02eee"
+							},
+							"documentation": "Поле «код_должности» хранится в таблице «Сотрудники» и ссылается на таблицу «Должности».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "795e721e21f1402d9809cf3b1f9e6aa9",
+								"_parent": {
+									"$ref": "0222b2eea10a43fc9ae303223936883b"
+								},
+								"reference": {
+									"$ref": "c1edb179eccc4e6492778509bff02eee"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "e7c5c39b37b24c58a241937d5f997481",
+								"_parent": {
+									"$ref": "0222b2eea10a43fc9ae303223936883b"
+								},
+								"reference": {
+									"$ref": "8e5772304f474a7c8ba3a992f9971855"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Одна должность может быть указана у нескольких сотрудников.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "9e155443494040ebb66a85d9a343efcc",
+							"_parent": {
+								"$ref": "c1edb179eccc4e6492778509bff02eee"
+							},
+							"name": "код_должности",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "968a2d7f78734cfbb63cb203feb9ded9",
+							"_parent": {
+								"$ref": "c1edb179eccc4e6492778509bff02eee"
+							},
+							"name": "наименование",
+							"type": "VARCHAR",
+							"length": "80",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "d178129679b94286bbf929b122b50450",
+							"_parent": {
+								"$ref": "c1edb179eccc4e6492778509bff02eee"
+							},
+							"name": "описание",
+							"type": "TEXT",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "8e5772304f474a7c8ba3a992f9971855",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Сотрудники",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "55909558c5274ea2aff73c2b3ceb3771",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "мастер",
+							"documentation": "Поле «код_мастера» хранится в таблице «Заказы на ремонт» и ссылается на таблицу «Сотрудники».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "e25dc9fee40b4ac183832f954ac47a83",
+								"_parent": {
+									"$ref": "55909558c5274ea2aff73c2b3ceb3771"
+								},
+								"reference": {
+									"$ref": "8e5772304f474a7c8ba3a992f9971855"
+								},
+								"cardinality": "0..1"
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "d47b158b9326426ba9be4e0e8c55af58",
+								"_parent": {
+									"$ref": "55909558c5274ea2aff73c2b3ceb3771"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "f5e6c1aa559847b6b69809308556feef",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "приёмщик",
+							"documentation": "Поле «код_приёмщика» хранится в таблице «Заказы на ремонт» и ссылается на таблицу «Сотрудники».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "0d58f95d33f047deb82fca73b209ec1b",
+								"_parent": {
+									"$ref": "f5e6c1aa559847b6b69809308556feef"
+								},
+								"reference": {
+									"$ref": "8e5772304f474a7c8ba3a992f9971855"
+								},
+								"cardinality": "0..1"
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "c6b0497337ae4917a7817276f5088f19",
+								"_parent": {
+									"$ref": "f5e6c1aa559847b6b69809308556feef"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "38f22ef011484b63ba833e194bf2e9e5",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "провёл",
+							"documentation": "Поле «код_автора» хранится в таблице «Результаты диагностики» и ссылается на таблицу «Сотрудники».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "c375bfa5ec7b42ad9b5c2110c87fec06",
+								"_parent": {
+									"$ref": "38f22ef011484b63ba833e194bf2e9e5"
+								},
+								"reference": {
+									"$ref": "8e5772304f474a7c8ba3a992f9971855"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "747a38bdd74143e9b702d3f0f92fd85b",
+								"_parent": {
+									"$ref": "38f22ef011484b63ba833e194bf2e9e5"
+								},
+								"reference": {
+									"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Кадровые реквизиты и одна должность. Допустимость назначения сотрудника на роль мастера или приёмщика проверяется прикладной логикой.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "d99979e4cd414a229ee75c1ea0f5f32b",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "код_сотрудника",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f221033a0251497181250e887ac2e440",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "код_должности",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "9e155443494040ebb66a85d9a343efcc"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "5d7a4de3b6c94313b6d9a6f4eeb74550",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "фио",
+							"type": "VARCHAR",
+							"length": "120"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "7ce7fae9c6bb4586bbcad2e0f4fb69ce",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "табельный_номер",
+							"type": "VARCHAR",
+							"length": "20",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "179e4fb5a903492aaf9f1bb6a67afad8",
+							"_parent": {
+								"$ref": "8e5772304f474a7c8ba3a992f9971855"
+							},
+							"name": "рабочий_телефон",
+							"type": "VARCHAR",
+							"length": "24",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "93462febe1144038844f8af43126c17c",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Статусы заказов",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "3cf382fbb9c34a17a9e20e5c1146b763",
+							"_parent": {
+								"$ref": "93462febe1144038844f8af43126c17c"
+							},
+							"documentation": "Поле «код_статуса» хранится в таблице «Заказы на ремонт» и ссылается на таблицу «Статусы заказов».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "058fdb6e08224e93a4b3c6312f2c55d2",
+								"_parent": {
+									"$ref": "3cf382fbb9c34a17a9e20e5c1146b763"
+								},
+								"reference": {
+									"$ref": "93462febe1144038844f8af43126c17c"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "7732aa8e25884615a9b5716f7744ddd4",
+								"_parent": {
+									"$ref": "3cf382fbb9c34a17a9e20e5c1146b763"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Справочник текущих статусов заказа. Содержит восемь состояний из жизненного цикла заказа.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "a7c719b0459a422c899e913dce5f9803",
+							"_parent": {
+								"$ref": "93462febe1144038844f8af43126c17c"
+							},
+							"name": "код_статуса",
+							"type": "VARCHAR",
+							"length": "24",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f04959a0dbf647b8bc158a3767ede106",
+							"_parent": {
+								"$ref": "93462febe1144038844f8af43126c17c"
+							},
+							"name": "наименование",
+							"type": "VARCHAR",
+							"length": "80",
+							"unique": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "dc8d9054f2684b01a3bdf490aa470fe8",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Заказы на ремонт",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "a6460ce549884338bf325d46140fc892",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"documentation": "Поле «код_заказа» хранится в таблице «Записи на приём» и ссылается на таблицу «Заказы на ремонт».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "c90437aff20946778b8d077f7d6bf4bd",
+								"_parent": {
+									"$ref": "a6460ce549884338bf325d46140fc892"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "ee1179f7ce2d490083c1ec0fa084110b",
+								"_parent": {
+									"$ref": "a6460ce549884338bf325d46140fc892"
+								},
+								"reference": {
+									"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "3a7f4112db604d5abdf9ccc95f9b7224",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"documentation": "Поле «код_заказа» хранится в таблице «Результаты диагностики» и ссылается на таблицу «Заказы на ремонт».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "bcf97fc6b4e14aadafd94f55f32df29b",
+								"_parent": {
+									"$ref": "3a7f4112db604d5abdf9ccc95f9b7224"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "9422751bd77b48d8974bb1b1503950e3",
+								"_parent": {
+									"$ref": "3a7f4112db604d5abdf9ccc95f9b7224"
+								},
+								"reference": {
+									"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "2232cfcef2424774b908af58bc0ede21",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"documentation": "Поле «код_заказа» хранится в таблице «Оплаты» и ссылается на таблицу «Заказы на ремонт».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "5a36a3aa6ac141d9a4a29e07bad93ed0",
+								"_parent": {
+									"$ref": "2232cfcef2424774b908af58bc0ede21"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "80d2dadf8f524b16a654295a95a71d2d",
+								"_parent": {
+									"$ref": "2232cfcef2424774b908af58bc0ede21"
+								},
+								"reference": {
+									"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "c34209c6e5064b9fbbcbfb8f31dc5c6b",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"documentation": "Поле «код_заказа» хранится в таблице «Сметы» и ссылается на таблицу «Заказы на ремонт».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "4a1eb54042ba4258a3dea4ff73645087",
+								"_parent": {
+									"$ref": "c34209c6e5064b9fbbcbfb8f31dc5c6b"
+								},
+								"reference": {
+									"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "16efc439697147deb17dd81e35173ec4",
+								"_parent": {
+									"$ref": "c34209c6e5064b9fbbcbfb8f31dc5c6b"
+								},
+								"reference": {
+									"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Номер уникален. Клиент хранится здесь и определяется для записей на приём через заказ.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "e1801959dbf5406babef926ea58360e8",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_заказа",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "a2cbe4a132ae41fe9640e4af1b9142a6",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "номер_заказа",
+							"type": "VARCHAR",
+							"length": "24",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "3fe66bf369d8422397fcd9765454360d",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_клиента",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "675a9e143e9d4145aaa63f9029bca586"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "a6306a174c8945b4bbbc61494bb3c505",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_мастера",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "d99979e4cd414a229ee75c1ea0f5f32b"
+							},
+							"nullable": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "364f685e090f4a3da735346a8480d30b",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_приёмщика",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "d99979e4cd414a229ee75c1ea0f5f32b"
+							},
+							"nullable": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "93a0802a25c248ebbce339d6c41dba2c",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_устройства",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "66a66ae77ec5499f89291acb812fa074"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "9fb49aa80d394725bfb64f183b7762a1",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "код_статуса",
+							"type": "VARCHAR",
+							"length": "24",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "a7c719b0459a422c899e913dce5f9803"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "d839df5649a940e88117d7c3baaf5242",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "неисправность",
+							"type": "TEXT"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "7897356654484118969e0d1e2f37b855",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "дата_создания",
+							"type": "DATETIME"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "347badd0b9ad42c5957872b6cb176f85",
+							"_parent": {
+								"$ref": "dc8d9054f2684b01a3bdf490aa470fe8"
+							},
+							"name": "причина_отмены",
+							"type": "VARCHAR",
+							"length": "255",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "f03a1476469b4fb59284f22216d5b009",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Интервалы приёма",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "8728029d581f40aeb8ae7b9285463b3d",
+							"_parent": {
+								"$ref": "f03a1476469b4fb59284f22216d5b009"
+							},
+							"documentation": "Поле «код_интервала» хранится в таблице «Записи на приём» и ссылается на таблицу «Интервалы приёма».",
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "230e033a23ef416a992d50f5a927d21d",
+								"_parent": {
+									"$ref": "8728029d581f40aeb8ae7b9285463b3d"
+								},
+								"reference": {
+									"$ref": "f03a1476469b4fb59284f22216d5b009"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "60b2b329933e4311ab174870822b623f",
+								"_parent": {
+									"$ref": "8728029d581f40aeb8ae7b9285463b3d"
+								},
+								"reference": {
+									"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+								},
+								"cardinality": "0..*"
+							},
+							"identifying": false
+						}
+					],
+					"documentation": "Начало уникально в общем расписании. Конец позже начала. Непересечение интервалов проверяется при формировании расписания.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "595085306a8c4dcabeaf47012b9a2e11",
+							"_parent": {
+								"$ref": "f03a1476469b4fb59284f22216d5b009"
+							},
+							"name": "код_интервала",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "6ec942feccd341fc93156a15dfe59cb7",
+							"_parent": {
+								"$ref": "f03a1476469b4fb59284f22216d5b009"
+							},
+							"name": "начало",
+							"type": "DATETIME",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "d83f3e44f83e42cda9c52bb6a85df309",
+							"_parent": {
+								"$ref": "f03a1476469b4fb59284f22216d5b009"
+							},
+							"name": "окончание",
+							"type": "DATETIME"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "81d53e449f4a4e7e8d44965cb8af1474",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Записи на приём",
+					"documentation": "При переносе сохраняются предшествующие записи. Два вычисляемых уникальных поля ограничивают активные записи по интервалу и по заказу.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "b180528b9db74572b2142a7568ea57f1",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "код_записи",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "6062edc5ac1c413b9e5e6c0b1bc966ea",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "код_заказа",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "e1801959dbf5406babef926ea58360e8"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "26f593a48ff14e0582682e8a8659c7fa",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "код_интервала",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "595085306a8c4dcabeaf47012b9a2e11"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f7c9036743674e38bd717ed407cc775f",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "дата_записи",
+							"type": "DATETIME"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "ff5bcc05825e4d9f814190cb42d2f1d1",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "состояние",
+							"type": "VARCHAR",
+							"length": "16"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "36159b49cb794a65be3cc6693574ceff",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "занятый_интервал",
+							"type": "BIGINT",
+							"nullable": true,
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "0f0cfb2c853c424b8fa38584f0656000",
+							"_parent": {
+								"$ref": "81d53e449f4a4e7e8d44965cb8af1474"
+							},
+							"name": "заказ_с_записью",
+							"type": "BIGINT",
+							"nullable": true,
+							"unique": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "28a02c45c4094fcea9cb269967fea6ee",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Результаты диагностики",
+					"documentation": "Поле код_автора ссылается на сотрудника, фактически выполнившего диагностику.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "f6e46e4d461e4051a051ae4a3a0d23c9",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "код_результата",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "bb341896a9194d05bf966aac2a838ce1",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "код_заказа",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "e1801959dbf5406babef926ea58360e8"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "1dbb3368443742a0ae18ae1efbe003ed",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "код_автора",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "d99979e4cd414a229ee75c1ea0f5f32b"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "494c08a9da5241dcbba0b33ab6eaa503",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "дата_диагностики",
+							"type": "DATETIME"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "34a02db4d6a8408080e21fcea2c1b215",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "неисправность",
+							"type": "TEXT"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "fcb714544c5645fdbafe08ebb1fe1955",
+							"_parent": {
+								"$ref": "28a02c45c4094fcea9cb269967fea6ee"
+							},
+							"name": "рекомендации",
+							"type": "TEXT",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "e06c7f46160e4accb42e40c23dae4d5f",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Оплаты",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "2c2d90aa652c477b8f81480dcfd3d493",
+							"_parent": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"name": "код_оплаты",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "fce54d18471a4c75ae567c2711bdf0a6",
+							"_parent": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"name": "код_заказа",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "e1801959dbf5406babef926ea58360e8"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f7e815532f1a495b85a6fb2d5ab946db",
+							"_parent": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"name": "дата_регистрации",
+							"type": "DATETIME"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "5fab903a28c747898cfc7e7afb357c72",
+							"_parent": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"name": "сумма",
+							"type": "DECIMAL",
+							"length": "12,2"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "71a84d8c5bb347a5926f1079e24bc5ab",
+							"_parent": {
+								"$ref": "e06c7f46160e4accb42e40c23dae4d5f"
+							},
+							"name": "состояние",
+							"type": "VARCHAR",
+							"length": "16"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "aac10ee073b04784a0d88a44ca213f5f",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Сметы",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "2a285f489cb54a7e9c6afc63bcaee6c6",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "8026197572fd48249ffefaa9b177d6d4",
+								"_parent": {
+									"$ref": "2a285f489cb54a7e9c6afc63bcaee6c6"
+								},
+								"reference": {
+									"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "1b9bbc030a2541b3a9dbe3c35cb9e536",
+								"_parent": {
+									"$ref": "2a285f489cb54a7e9c6afc63bcaee6c6"
+								},
+								"reference": {
+									"$ref": "e64037ba5daf4280bce4851afa640be3"
+								},
+								"cardinality": "0..*"
+							}
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "cd2a3592df20477eb0d6dc94f47b64ff",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "7ef73d9acaec42f0b1ed079357e120c8",
+								"_parent": {
+									"$ref": "cd2a3592df20477eb0d6dc94f47b64ff"
+								},
+								"reference": {
+									"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "987b69c75e864b53a97c1285fe9576cb",
+								"_parent": {
+									"$ref": "cd2a3592df20477eb0d6dc94f47b64ff"
+								},
+								"reference": {
+									"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+								},
+								"cardinality": "0..*"
+							}
+						}
+					],
+					"documentation": "Номер версии уникален внутри заказа. Согласованная версия хранит цены и сумму на момент согласования.",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "999465a154eb4b09acf036af6371565d",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "код_сметы",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f49202fde3b548999396e68639f6f649",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "код_заказа",
+							"type": "BIGINT",
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "e1801959dbf5406babef926ea58360e8"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "6cd317537e624134b949ff59e77a82ac",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "номер_версии",
+							"type": "INT"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "fd3ceee8d9fb4367a722d50469b9dc60",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "дата_сметы",
+							"type": "DATETIME"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "8d978da285e34f54b38315a2be8dfe90",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "итог",
+							"type": "DECIMAL",
+							"length": "12,2"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "edbc869d68b24f77b7ddc1a8a9b221d0",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "решение",
+							"type": "VARCHAR",
+							"length": "16",
+							"nullable": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "d7f83bf1473540c78544e39b2c37a837",
+							"_parent": {
+								"$ref": "aac10ee073b04784a0d88a44ca213f5f"
+							},
+							"name": "дата_решения",
+							"type": "DATETIME",
+							"nullable": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "c40d6a70cb4e4a09a9d3b80c1a28fd3d",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Услуги",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "05893d4f6ec6453f93a2018793be0e1b",
+							"_parent": {
+								"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "f1969607b4b14063b85c8f6150dee999",
+								"_parent": {
+									"$ref": "05893d4f6ec6453f93a2018793be0e1b"
+								},
+								"reference": {
+									"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "de418cfa929f4eeabd622d27a3efab08",
+								"_parent": {
+									"$ref": "05893d4f6ec6453f93a2018793be0e1b"
+								},
+								"reference": {
+									"$ref": "e64037ba5daf4280bce4851afa640be3"
+								},
+								"cardinality": "0..*"
+							}
+						}
+					],
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "54c6fb4f2bb94b528f6a0cff30413b41",
+							"_parent": {
+								"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+							},
+							"name": "код_услуги",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "97eeee59141a47248d47d571e54e032a",
+							"_parent": {
+								"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+							},
+							"name": "наименование",
+							"type": "VARCHAR",
+							"length": "120",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "fb8a704e98594a49b0eff4f96feb031d",
+							"_parent": {
+								"$ref": "c40d6a70cb4e4a09a9d3b80c1a28fd3d"
+							},
+							"name": "текущая_цена",
+							"type": "DECIMAL",
+							"length": "12,2"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "b41bf611ce7b4d53a1509100640ac01e",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Запасные части",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "f3d82812aee24178849d99bdf085304d",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "996ff596fcf04d9ab5c008c99ff3bc42",
+								"_parent": {
+									"$ref": "f3d82812aee24178849d99bdf085304d"
+								},
+								"reference": {
+									"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "dada7ba6aa504cfbb0426bad96ae9ef0",
+								"_parent": {
+									"$ref": "f3d82812aee24178849d99bdf085304d"
+								},
+								"reference": {
+									"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+								},
+								"cardinality": "0..*"
+							}
+						}
+					],
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "2d0aedee5f0e4e23900a8162bd84806d",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"name": "код_части",
+							"type": "BIGINT",
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "c0051eb2e2114a6d9dd07a6bcf26762b",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"name": "артикул",
+							"type": "VARCHAR",
+							"length": "48",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "9094e1415dec43a5b972a74903c385da",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"name": "наименование",
+							"type": "VARCHAR",
+							"length": "120"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "bf24b440a89a4d6cac709e3daf40dd38",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"name": "текущая_цена",
+							"type": "DECIMAL",
+							"length": "12,2"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "4e52fd19914c439e9b988d210801ee64",
+							"_parent": {
+								"$ref": "b41bf611ce7b4d53a1509100640ac01e"
+							},
+							"name": "остаток",
+							"type": "INT"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "e64037ba5daf4280bce4851afa640be3",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Работы в смете",
+					"documentation": "Составной ключ (код_сметы, код_услуги).",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "bf2cf4c5e9df4e6fa59aa7fa0b376731",
+							"_parent": {
+								"$ref": "e64037ba5daf4280bce4851afa640be3"
+							},
+							"name": "код_сметы",
+							"type": "BIGINT",
+							"primaryKey": true,
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "999465a154eb4b09acf036af6371565d"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "42b20695137e4842ba78e6fa77282dd5",
+							"_parent": {
+								"$ref": "e64037ba5daf4280bce4851afa640be3"
+							},
+							"name": "код_услуги",
+							"type": "BIGINT",
+							"primaryKey": true,
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "54c6fb4f2bb94b528f6a0cff30413b41"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "041b762847f244c48714ca4f9cf414bc",
+							"_parent": {
+								"$ref": "e64037ba5daf4280bce4851afa640be3"
+							},
+							"name": "количество",
+							"type": "INT"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f2a088bf709449fb92397522c6550aa8",
+							"_parent": {
+								"$ref": "e64037ba5daf4280bce4851afa640be3"
+							},
+							"name": "цена_единицы",
+							"type": "DECIMAL",
+							"length": "12,2"
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "a9d672d2d9d74117b471b53562bf71d9",
+					"_parent": {
+						"$ref": "679649b336eb429eafd97c1726d5b1c7"
+					},
+					"name": "Запчасти в смете",
+					"documentation": "Составной ключ (код_сметы, код_части).",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "8479d9bec24f49bbbbcc4971a5cc4154",
+							"_parent": {
+								"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+							},
+							"name": "код_сметы",
+							"type": "BIGINT",
+							"primaryKey": true,
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "999465a154eb4b09acf036af6371565d"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "f575fd420dd64fc787498f70a9fa4b78",
+							"_parent": {
+								"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+							},
+							"name": "код_части",
+							"type": "BIGINT",
+							"primaryKey": true,
+							"foreignKey": true,
+							"referenceTo": {
+								"$ref": "2d0aedee5f0e4e23900a8162bd84806d"
+							}
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "d2ec35ea7faa481cb3fefc17655074ff",
+							"_parent": {
+								"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+							},
+							"name": "количество",
+							"type": "INT"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "82315ff9b5b94f929eee3bef26211fe3",
+							"_parent": {
+								"$ref": "a9d672d2d9d74117b471b53562bf71d9"
+							},
+							"name": "цена_единицы",
+							"type": "DECIMAL",
+							"length": "12,2"
+						}
+					]
+				}
+			]
+		}
+	],
+	"documentVersion": 1
+}
