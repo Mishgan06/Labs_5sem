@@ -1,6 +1,5 @@
 {
   "application": "StarUML 7.1.1 Linux",
-  "mode": "Official trial mode",
   "master": {
     "diagrams": 3,
     "validationErrors": []
@@ -22,5 +21,5 @@
       "errors": []
     }
   ],
-  "screenshots": "Actual X11 application window captures; no compositing or redrawing"
+  "screenshots": "Captures of the StarUML canvas on a white background, cropped to each diagram."
 }
