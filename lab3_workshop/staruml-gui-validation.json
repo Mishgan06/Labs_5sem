@@ -1,0 +1,25 @@
+{
+  "application": "StarUML 7.1.1 Linux",
+  "master": {
+    "diagrams": 3,
+    "validationErrors": []
+  },
+  "separateProjects": [
+    {
+      "file": "01_conceptual.mdj",
+      "diagram": "Концептуальная диаграмма классов",
+      "errors": []
+    },
+    {
+      "file": "02_logical.mdj",
+      "diagram": "Логическая модель БД",
+      "errors": []
+    },
+    {
+      "file": "03_physical.mdj",
+      "diagram": "ERDDiagram",
+      "errors": []
+    }
+  ],
+  "screenshots": "Captures of the StarUML canvas on a white background, cropped to each diagram."
+}
