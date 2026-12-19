@@ -6,7 +6,13 @@ $$y=\frac{(x-2)^2(x+4)}4.$$
 
 ### 1. Раскрытие скобок и область определения
 
-$$\begin{aligned}(x-2)^2&=x^2-4x+4,\\ (x^2-4x+4)(x+4)&=x^3+4x^2-4x^2-16x+4x+16\\&=x^3-12x+16,\\ y&=\frac{x^3}{4}-3x+4.\end{aligned}$$
+$$(x-2)^2=x^2-4x+4,$$
+
+$$(x^2-4x+4)(x+4)=x^3+4x^2-4x^2-16x+4x+16$$
+
+$$x^3+4x^2-4x^2-16x+4x+16=x^3-12x+16.$$
+
+$$y=\frac{x^3}{4}-3x+4.$$
 
 Это многочлен, поэтому $D(y)=\mathbb R$. Функция непрерывна и дифференцируема при всех действительных $x$.
 
@@ -31,13 +37,15 @@ $$\lim_{x\to-\infty}f(x)=-\infty,\qquad\lim_{x\to+\infty}f(x)=+\infty.$$
 
 Вертикальных асимптот нет: функция непрерывна на всей числовой прямой. Горизонтальных асимптот нет, поскольку пределы бесконечны. Наклонных асимптот также нет:
 
-$$\lim_{x\to\pm\infty}\frac{f(x)}x=\lim_{x\to\pm\infty}\left(\frac{x^2}{4}-3+\frac4x\right)=+\infty.$$
+$$\lim_{x\to\pm\infty}\left(\frac{f(x)}x\right)=\lim_{x\to\pm\infty}\left(\frac{x^2}{4}-3+\frac4x\right)=+\infty.$$
 
 Область значений: $E(y)=\mathbb R$.
 
 ### 4. Первая производная, монотонность, экстремумы
 
-$$\begin{aligned}y'&=\left(\frac{x^3}{4}-3x+4\right)'\\&=\frac{3x^2}{4}-3=\frac{3(x-2)(x+2)}4.\end{aligned}$$
+$$y'=\left(\frac{x^3}{4}-3x+4\right)'$$
+
+$$=\frac{3x^2}{4}-3=\frac{3(x-2)(x+2)}4.$$
 
 Приравняем производную к нулю: $x^2=4$, откуда $x=-2$ и $x=2$.
 
@@ -88,7 +96,9 @@ $$x\arctan x=0\ \Rightarrow\ x=0.$$
 
 Используем правило производной произведения $(uv)'=u'v+uv'$.
 
-$$\begin{aligned}y'&=(x)'\arctan x+x(\arctan x)'\\&=\arctan x+\frac{x}{1+x^2}.\end{aligned}$$
+$$y'=(x)'\arctan x+x(\arctan x)'$$
+
+$$=\arctan x+\frac{x}{1+x^2}.$$
 
 При $x<0$ оба слагаемых отрицательны, при $x>0$ — положительны. При $x=0$ производная равна нулю; других критических точек нет.
 
@@ -101,7 +111,13 @@ $$\begin{aligned}y'&=(x)'\arctan x+x(\arctan x)'\\&=\arctan x+\frac{x}{1+x^2}.\e
 
 ### 4. Вторая производная и выпуклость
 
-$$\begin{aligned}y''&=\frac1{1+x^2}+\left(\frac{x}{1+x^2}\right)'\\&=\frac1{1+x^2}+\frac{1+x^2-2x^2}{(1+x^2)^2}\\&=\frac{1+x^2+1-x^2}{(1+x^2)^2}\\&=\frac2{(1+x^2)^2}>0.\end{aligned}$$
+$$y''=\frac1{1+x^2}+\left(\frac{x}{1+x^2}\right)'$$
+
+$$=\frac1{1+x^2}+\frac{1+x^2-2x^2}{(1+x^2)^2}$$
+
+$$=\frac{1+x^2+1-x^2}{(1+x^2)^2}$$
+
+$$=\frac2{(1+x^2)^2}>0.$$
 
 График изгибается вверх (∪) на всей числовой прямой. Вторая производная нигде не обращается в ноль и не меняет знак, поэтому точек перегиба нет.
 
@@ -116,14 +132,14 @@ $$\lim_{x\to\pm\infty}x\arctan x=+\infty.$$
 При $x\to+\infty$:
 
 $$k_+=\lim_{x\to+\infty}\arctan x=\frac\pi2.$$
-$$b_+=\lim_{x\to+\infty}x\left(\arctan x-\frac\pi2\right)=-\lim_{t\to0^+}\frac{\arctan t}{t}=-1.$$
+$$b_+=\lim_{x\to+\infty}x\left(\arctan x-\frac\pi2\right)=-\lim_{t\to0^+}\left(\frac{\arctan t}{t}\right)=-1.$$
 
-Здесь использованы формула $\arctan x-\pi/2=-\arctan(1/x)$ для $x>0$, замена $t=1/x$ и предел $\lim_{t\to0}\arctan(t)/t=1$.
+Здесь использованы формула $\arctan x-\pi/2=-\arctan(1/x)$ для $x>0$, замена $t=1/x$ и известный предел отношения arctg t к t при t, стремящемся к нулю, равный 1.
 
 При $x\to-\infty$:
 
 $$k_-=\lim_{x\to-\infty}\arctan x=-\frac\pi2.$$
-$$b_-=\lim_{x\to-\infty}x\left(\arctan x+\frac\pi2\right)=-\lim_{t\to0^-}\frac{\arctan t}{t}=-1.$$
+$$b_-=\lim_{x\to-\infty}x\left(\arctan x+\frac\pi2\right)=-\lim_{t\to0^-}\left(\frac{\arctan t}{t}\right)=-1.$$
 
 Итак, две наклонные асимптоты:
 
